@@ -5,7 +5,7 @@
    parts = 높은 단계가 걸린 지역 (한국어, 영어) / id = 0404.go.kr 국가 페이지 번호
    근거: 외교부 보도자료(2026 상반기 정기조정, 중동 7개국 3단계 상향 2026-03-08, 사우디 3단계 2026-10-11 등)와
         0404.go.kr 국가별 페이지 검색 결과 */
-const SAFETY_CHECKED = "2026-12-02";
+const SAFETY_CHECKED = "2026-12-03";
 const SAFETY = {
   jp: { main: 0, max: 0, id: 183 },
   cn: { main: null, max: 2.5, parts: ["티베트·신장위구르 자치구 특별여행주의보", "Special advisory for Tibet and Xinjiang"] },
@@ -19,7 +19,7 @@ const SAFETY = {
   id: { main: 1, max: 2, parts: ["서파푸아·파푸아·말루쿠·아체주 2단계 · 발리 등 나머지 1단계 · 중부칼리만탄주 특별여행주의보는 2026-11-17 해제", "Level 2: West Papua, Papua, Maluku, Aceh · level 1 elsewhere incl. Bali · Central Kalimantan special advisory lifted 2026-11-17"] },
   kh: { main: 1, max: 3, id: 259, parts: ["시하누크빌시·캄폿주 보코산·바벳시·포이펫시, 태국 국경 50km 이내 3단계 · 시하누크빌주 2단계", "Level 3: Sihanoukville city, Bokor (Kampot), Bavet, Poipet and within 50 km of the Thai border · Level 2: Preah Sihanouk province"] },
   la: { main: null, max: 4, parts: ["골든트라이앵글 경제특구 여행금지(취업 사기 피해)", "Travel ban: Golden Triangle Special Economic Zone (job-scam victims)"] },
-  np: { main: 1, max: 1 },
+  np: { main: 2.5, max: 2.5, parts: ["카트만두가 있는 바그마티주 특별여행주의보 유지(2026-08-28 홍수로 발령, 12-02 연장) · 포카라가 있는 간다키주와 룸비니·코시주는 2026-12-02 2단계로 하향 · 그 밖의 지역 1단계", "Special advisory remains for Bagmati incl. Kathmandu (issued 2026-08-28 after floods, extended 12-02) · Gandaki (Pokhara), Lumbini and Koshi lowered to level 2 on 2026-12-02 · level 1 elsewhere"] },
   lk: { main: 1, max: 1 },
   mv: { main: 1, max: 1 },
   bt: { main: 1, max: 1 },
@@ -42,7 +42,7 @@ const SAFETY = {
   ar: { main: 2, max: 2 },
   bo: { main: null, max: 3, parts: ["코차밤바주 3단계(2025-07 상향), 일부 지역 특별여행주의보", "Level 3: Cochabamba (raised July 2025); special advisory in some areas"] },
   pe: { main: null, max: 3, parts: ["일부 지역 2·3단계", "Levels 2–3 in some areas"] },
-  mx: { main: null, max: 2.5, parts: ["과나후아토주 특별여행주의보 등", "Special advisory for Guanajuato state and others"] },
+  mx: { main: 2, max: 3, parts: ["치아파스주·시날로아주 3단계, 그 밖의 지역(칸쿤·멕시코시티 포함) 2단계 · 과나후아토주 특별여행주의보는 2026-12-02 해제", "Level 3: Chiapas and Sinaloa; level 2 elsewhere incl. Cancún and Mexico City · Guanajuato special advisory lifted 2026-12-02"] },
   eg: { main: null, max: 3, parts: ["일부 지역 1·2·3단계 (시나이반도·리비아 국경 등)", "Levels 1–3 in parts (e.g. Sinai, Libyan border areas)"] },
   ma: { main: 1, max: 3, parts: ["서사하라 모래방어벽 서쪽 2단계, 동쪽 3단계", "Western Sahara: level 2 west of the sand berm, level 3 east of it"] },
   za: { main: 2, max: 2, parts: ["2025-12 특별여행주의보 해제 후 전역 2단계", "Whole country level 2 after the special advisory was lifted (Dec 2025)"] },
