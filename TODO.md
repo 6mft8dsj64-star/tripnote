@@ -2,6 +2,15 @@
 
 > 마지막 정리: 2026-11-23
 
+## 보안 점검 (2026-12-05, 자세한 내용은 `SECURITY.md`)
+- [x] 운영 중인 Firebase를 밖에서 직접 공격 + 규칙·코드 검토 → **개인정보(이름·이메일·비밀번호·저장 계획)는 본인만 접근 가능, 대량 유출 경로 없음**
+- [x] `auth.js` 프로필 사진 주소 https만 허용 + escape (방어적 조치)
+- [ ] **(콘솔) App Check를 Firestore에 "강제(Enforce)"로 전환** — 공개 시세 긁기·UID 수집 차단 (reCAPTCHA 못 뜨는 환경 영향 확인 후)
+- [ ] (콘솔) Authentication → 이메일 열거 보호 켜짐 확인
+- [ ] (콘솔) 비밀번호 최소 길이 6 → 8자 이상
+- [ ] (콘솔) Google Cloud에서 API 키에 HTTP 리퍼러 제한(우리 도메인만)
+- [ ] (선택) 완전 익명화: 공유 시세 문서 ID에서 uid 제거 설계 (조작 방지·본인 삭제 대안 필요)
+
 ## 은행 환율 연동
 - [x] 한국수출입은행 환율 API 연결 구조 (GitHub Actions 평일 11~18시 매시간 → `rates-bank.json` → 사이트)
 - [ ] **수출입은행 인증키 발급 → GitHub 저장소 Settings → Secrets and variables → Actions → `KEXIM_KEY` 저장**

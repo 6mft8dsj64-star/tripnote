@@ -56,9 +56,11 @@
     $("#setAccountRow").hidden = !user; // 설정 창의 로그아웃 버튼은 로그인했을 때만
     if (user) {
       const name = user.displayName || (user.email || "").split("@")[0] || t("auth.traveler");
-      const avatar = user.photoURL
-        ? `<img src="${user.photoURL}" alt="" referrerpolicy="no-referrer" />`
-        : `<span class="avatar-txt">${name.slice(0, 1).toUpperCase()}</span>`;
+      // 사진 주소는 https인 것만 쓰고, 속성값도 escape해요 (혹시 모를 주소 조작 방지)
+      const photo = typeof user.photoURL === "string" && /^https:\/\//.test(user.photoURL) ? user.photoURL : "";
+      const avatar = photo
+        ? `<img src="${esc(photo)}" alt="" referrerpolicy="no-referrer" />`
+        : `<span class="avatar-txt">${esc(name.slice(0, 1).toUpperCase())}</span>`;
       area.innerHTML = `<button class="user-chip" id="accountBtn" type="button" title="${t("auth.myAccount")}">${avatar}<span class="user-name">${esc(name)}</span></button>`;
       $("#accountBtn").onclick = openAccount;
     } else {
