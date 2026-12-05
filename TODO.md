@@ -15,20 +15,17 @@
 - [x] 한국수출입은행 환율 API 연결 구조 (GitHub Actions 평일 11~18시 매시간 → `rates-bank.json` → 사이트)
 - [ ] **수출입은행 인증키 발급 → GitHub 저장소 Settings → Secrets and variables → Actions → `KEXIM_KEY` 저장**
 - [ ] 키 저장 후 Actions 탭 → "은행 환율 갱신" → Run workflow 로 첫 실행 확인 (해외 서버 차단 여부 확인)
-- [ ] 하나은행 환율정보조회 API: 사업자등록 필요 → 승인되면 `scripts/fetch-bank-rates.mjs`의 hana() 구현, 저장소 Variables에 `RATES_PROVIDER=hana`
 
 ## 로그인 서비스 연결
 - [x] Firebase 프로젝트 생성 → `firebase-config.js`에 설정값 입력
 - [x] GitHub Pages로 사이트 공개 (https://6mft8dsj64-star.github.io/tripnote/), Firebase 승인된 도메인 추가
 - [x] Firestore 보안 규칙 게시 (회원 데이터 본인만, 문의 관리자만)
-- [ ] Apple 로그인: Apple 개발자 프로그램(연 $99) 가입 후 설정
 - [x] 개인정보처리방침 페이지(`privacy.html`), 회원 탈퇴 기능 추가
 - [x] `privacy.html` 개인정보 보호책임자 이름·이메일 입력
 
 ## 여행자 공유 시세
 - [x] 사용자들이 입력한 항공권 가격을 모아 중간값·범위 표시 (`crowd.js`)
 - [x] Firestore 규칙에 `fares` 추가해서 게시
-- [ ] (나중에) 데이터가 많이 쌓이면: 월별 시세, 하루 1번 미리 계산해 두기(Cloud Functions, 유료 요금제 필요)
 
 ## 안전 · 여행경보 (2026-11-27)
 - [x] 나라별 외교부 여행경보 요약 표시 (`safety.js`, 확인 날짜·외교부 링크)
@@ -53,13 +50,6 @@
 - [x] 첫 화면: 제목 + [로그인하기] [로그인 없이 하기] + 기능 소개 (PC 넓게, 휴대폰 2×2), 15개 언어
 - [x] 로그인 창: 어두운 배경 + 가운데 창, ✕·바깥 클릭·Esc로 닫기, 로그인 유지 체크
 - [x] 로그인 없이 하기: 탭에만 보관, 계획 저장은 로그인 필요
-- [ ] Apple 로그인 준비되면 `index.html`의 `appleBtn`에서 `hidden` 지우기
-
-## 회원가입 본인 확인 (보류 — 2026-11-22)
-- [ ] A안: 가입 시 출생연도 + "만 14세 이상" 체크 (무료, 바로 가능)
-- [ ] B안: 전화번호 문자 인증 (Firebase Blaze 요금제 필요, 문자 건당 요금, 한국 번호만 허용·예산 알림 설정)
-- [ ] PASS 본인인증: 사업자등록 + 본인인증 회사 계약 + 서버(Cloud Functions) 필요. 주민번호는 사이트가 직접 받거나 저장하면 안 됨. 외국인 사용 불가
-- 사용자가 결정하면 진행
 
 ## 다국어 추가 작업
 - [x] 도시·명소·숙소·팁·비자 데이터 13개 언어 번역 (`lang/data/*.js`)
