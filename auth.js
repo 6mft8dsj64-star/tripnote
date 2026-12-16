@@ -70,7 +70,9 @@
   }
 
   const errText = (e) => {
-    const k = `err.${e?.code}`;
+    // 콘솔 비밀번호 정책(요구 모드)에 걸리면 이 코드가 와요 → 약한 비밀번호 안내로 보여줘요
+    const code = e?.code === "auth/password-does-not-meet-requirements" ? "auth/weak-password" : e?.code;
+    const k = `err.${code}`;
     return e && I18N.dict.ko[k] !== undefined ? t(k) : t("err.generic", { c: e?.code || e?.message || "?" });
   };
 
@@ -174,6 +176,7 @@
         await auth.sendPasswordResetEmail(email);
         msg(t("auth.resetSent"), true);
       } else if (mode === "signup") {
+        if (pw.length < 8) throw { code: "x", message: "", text: t("err.auth/weak-password") };
         if (pw !== $("#authPw2").value) throw { code: "x", message: "", text: t("auth.pwMismatch") };
         const name = $("#authName").value.trim();
         const cred = await auth.createUserWithEmailAndPassword(email, pw);

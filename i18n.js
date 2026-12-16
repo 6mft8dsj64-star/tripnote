@@ -258,7 +258,7 @@
       "auth.google": "Google로 계속하기", "auth.apple": "Apple로 계속하기", "auth.or": "또는 이메일",
       "auth.title.login": "로그인", "auth.title.signup": "회원가입", "auth.title.reset": "비밀번호 재설정",
       "auth.submit.login": "이메일로 로그인", "auth.submit.signup": "가입하기", "auth.submit.reset": "재설정 메일 보내기",
-      "auth.name": "이름", "auth.namePh": "홍길동", "auth.email": "이메일", "auth.pw": "비밀번호", "auth.pwPh": "6자 이상", "auth.pw2": "비밀번호 확인",
+      "auth.name": "이름", "auth.namePh": "홍길동", "auth.email": "이메일", "auth.pw": "비밀번호", "auth.pwPh": "8자 이상", "auth.pw2": "비밀번호 확인",
       "auth.toSignup": "처음이신가요? 회원가입", "auth.toLogin": "이미 계정이 있어요 · 로그인", "auth.toReset": "비밀번호를 잊었어요",
       "auth.guest": "로그인 없이 둘러보기 →",
       "auth.fine1": "둘러보기 중 만든 계획은 이 브라우저에만 저장되고, 나중에 로그인하면 내 계정으로 옮겨져요.",
@@ -269,7 +269,7 @@
       "sync.saved": "☁️ 저장됨", "sync.saving": "저장 중…", "sync.fail": "⚠️ 클라우드 저장 실패",
       "err.generic": "로그인 중 문제가 생겼어요. ({c})",
       "err.auth/invalid-email": "이메일 형식이 올바르지 않아요.", "err.auth/missing-password": "비밀번호를 입력해 주세요.",
-      "err.auth/weak-password": "비밀번호는 6자 이상이어야 해요.", "err.auth/email-already-in-use": "이미 가입된 이메일이에요. 로그인해 주세요.",
+      "err.auth/weak-password": "비밀번호는 8자 이상이어야 해요.", "err.auth/email-already-in-use": "이미 가입된 이메일이에요. 로그인해 주세요.",
       "err.auth/invalid-credential": "이메일 또는 비밀번호가 맞지 않아요.", "err.auth/wrong-password": "이메일 또는 비밀번호가 맞지 않아요.",
       "err.auth/user-not-found": "가입되지 않은 이메일이에요.", "err.auth/too-many-requests": "시도가 너무 많아요. 잠시 후 다시 시도해 주세요.",
       "err.auth/popup-closed-by-user": "로그인 창이 닫혔어요. 다시 시도해 주세요.", "err.auth/cancelled-popup-request": "",
@@ -578,7 +578,7 @@
       "auth.google": "Continue with Google", "auth.apple": "Continue with Apple", "auth.or": "or use email",
       "auth.title.login": "Sign in", "auth.title.signup": "Create account", "auth.title.reset": "Reset password",
       "auth.submit.login": "Sign in with email", "auth.submit.signup": "Create account", "auth.submit.reset": "Send reset email",
-      "auth.name": "Name", "auth.namePh": "Your name", "auth.email": "Email", "auth.pw": "Password", "auth.pwPh": "At least 6 characters", "auth.pw2": "Confirm password",
+      "auth.name": "Name", "auth.namePh": "Your name", "auth.email": "Email", "auth.pw": "Password", "auth.pwPh": "At least 8 characters", "auth.pw2": "Confirm password",
       "auth.toSignup": "New here? Create an account", "auth.toLogin": "Have an account? Sign in", "auth.toReset": "Forgot password?",
       "auth.guest": "Continue without signing in →",
       "auth.fine1": "Plans you make as a guest stay in this browser and move to your account when you sign in.",
@@ -589,7 +589,7 @@
       "sync.saved": "☁️ Saved", "sync.saving": "Saving…", "sync.fail": "⚠️ Cloud save failed",
       "err.generic": "Something went wrong while signing in. ({c})",
       "err.auth/invalid-email": "That email address isn't valid.", "err.auth/missing-password": "Enter your password.",
-      "err.auth/weak-password": "Passwords need at least 6 characters.", "err.auth/email-already-in-use": "This email is already registered. Please sign in.",
+      "err.auth/weak-password": "Passwords need at least 8 characters.", "err.auth/email-already-in-use": "This email is already registered. Please sign in.",
       "err.auth/invalid-credential": "Email or password is incorrect.", "err.auth/wrong-password": "Email or password is incorrect.",
       "err.auth/user-not-found": "No account uses this email.", "err.auth/too-many-requests": "Too many attempts. Try again in a little while.",
       "err.auth/popup-closed-by-user": "The sign-in window was closed. Try again.", "err.auth/cancelled-popup-request": "",
@@ -667,7 +667,7 @@
     { code: "id", name: "Bahasa Indonesia", locale: "id-ID" }, { code: "tr", name: "Türkçe", locale: "tr-TR" },
     { code: "ar", name: "العربية", locale: "ar" },
   ];
-  const VERSION = "20261127e";
+  const VERSION = "20261216a";
   const isLang = (c) => LANGS.some((l) => l.code === c);
 
   // ---------- 설정 ----------
