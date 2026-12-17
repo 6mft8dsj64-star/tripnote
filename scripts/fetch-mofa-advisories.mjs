@@ -228,35 +228,33 @@ async function main() {
     return x.iso || x.country ? x : null;
   });
 
-  // 5) 사건사고 유형(데이터셋 15076236, CountryAccidentService2) → 나라별 자주 발생하는 사건·사고 유형(치안 팁).
+  // 5) 사건사고 유형(데이터셋 15076236) → 나라별 자주 발생하는 사건·사고 유형(치안 팁).
+  //    data.go.kr 스펙상 오퍼레이션명이 서비스명과 같아요: CountryAccidentService2/CountryAccidentService2
   const acc = await probeService(svcKey, "사건사고 유형", "15076236", [
+    "CountryAccidentService2/CountryAccidentService2",
     "CountryAccidentService2/getCountryAccidentList2",
-    "CountryAccidentService2/getCountryAccidentList",
-    "CountryAccidentService/getCountryAccidentList",
   ], (it) => {
     const x = {
       iso: pick(it, "country_iso_alp2", "countryisoalp2", "isoCode", "iso").toUpperCase(),
       country: pick(it, "country_nm", "countryName", "countrynm"),
-      type: pick(it, "accident_ty", "accidentty", "acdnt_ty", "sfpsn_ty", "type", "incident_ty"),
-      year: pick(it, "occrn_year", "happen_year", "year", "written_dt").replace(/[^0-9]/g, "").slice(0, 4),
-      content: pick(it, "remark", "cn", "content", "acdnt_cn", "sfpsn_cn"),
+      type: pick(it, "accident_ty", "accidentty", "acdnt_ty", "sfpsn_ty", "type", "incident_ty", "acdnt_type"),
+      year: pick(it, "occrn_year", "happen_year", "year", "wrt_dt", "written_dt").replace(/[^0-9]/g, "").slice(0, 4),
+      content: pick(it, "remark", "cn", "content", "acdnt_cn", "sfpsn_cn", "accident_cn"),
     };
     return (x.iso || x.country) && (x.type || x.content) ? x : null;
   });
 
-  // 6) 국가·지역별 치안환경(데이터셋 15099532) → 나라별 치안 상황 설명. 서비스명 미확정이라 후보 시도.
+  // 6) 국가·지역별 치안환경(데이터셋 15099532, SecurityEnvironmentService) → 실업률·자살률 등 지표(참고용).
   const sec = await probeService(svcKey, "치안환경", "15099532", [
-    "CountrySafetyService6/getCountrySafetyList6",
-    "CountrySecurityService/getCountrySecurityList",
-    "CountrySafetyService2/getCountrySafetyList2",
-    "PublicOrderService/getPublicOrderList",
+    "SecurityEnvironmentService/getSecurityEnvironmentList",
   ], (it) => {
     const x = {
       iso: pick(it, "country_iso_alp2", "countryisoalp2", "isoCode", "iso").toUpperCase(),
       country: pick(it, "country_nm", "countryName", "countrynm"),
-      text: pick(it, "remark", "cn", "content", "security_cn", "scrty_cn", "public_order"),
+      unemp: pick(it, "unemployment_rate", "unemploymentrate"),
+      unempYear: pick(it, "unemployment_rate_year", "unemploymentrateyear"),
     };
-    return (x.iso || x.country) && x.text ? x : null;
+    return x.iso || x.country ? x : null;
   });
 
   const skipped = [
