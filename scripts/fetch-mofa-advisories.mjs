@@ -185,10 +185,17 @@ async function main() {
   }
   if (!historyOp) console.log("변경 이력은 생략해요(경로 미확인/미승인). 현재 경보 단계는 정상 수집됐어요.");
 
+  // 히스토리가 있으면 국가별 '기준일(최근 변경일)'을 채워요 → 사이트가 off.updated 로 실제 날짜를 보여줘요.
+  let latestAdj = "";
+  for (const a of adjustments) {
+    if (a.date && a.date > latestAdj) latestAdj = a.date;
+    if (a.iso && a.date && countries[a.iso] && a.date > (countries[a.iso].updated || "")) countries[a.iso].updated = a.date;
+  }
+
   const next = {
     source: "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
     sourceUrl: "https://www.0404.go.kr/",
-    updated: latest || kstDay(),
+    updated: latest || latestAdj || kstDay(),
     countsBy: { countries: Object.keys(countries).length, rows: matched, adjustments: adjustments.length },
     countries, adjustments,
   };
