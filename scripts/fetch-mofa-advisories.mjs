@@ -73,10 +73,13 @@ export function normalizeAlarms(items) {
     matched++;
     if (date && date > latest) latest = date;
     const special = /특별여행주의보|special/i.test(region);
-    const c = (countries[iso] ||= { kr: krName, en: enName, max: 0, special: false, updated: "", regions: [] });
+    // region_ty 가 "전체/전역"이면 전국 공통단계(baseline). "일부"면 일부 지역만.
+    const whole = /전체|전역|whole|entire|all|nation/i.test(region);
+    const c = (countries[iso] ||= { kr: krName, en: enName, base: 0, max: 0, special: false, updated: "", regions: [] });
     if (krName && !c.kr) c.kr = krName;
     if (enName && !c.en) c.en = enName;
     if (lvl > c.max) c.max = lvl;
+    if (whole && lvl > c.base) c.base = lvl; // 전국에 걸린 단계 중 최고 = 관광지 기준 단계
     if (special) c.special = true;
     if (date && date > c.updated) c.updated = date;
     if (lvl > 0 || region) c.regions.push({ lvl, region: region || "", date });

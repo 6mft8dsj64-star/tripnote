@@ -326,14 +326,13 @@
     return { mode: "via", airlines: VIA[d.region].split(","), price: d.flight.avg + addKrw, dep: depCode !== "ICN" ? dep : null, sib };
   }
   const routeLabel = (r) => t(`route.${r.mode}`);
-  // ---------- 외교부 여행경보 (safety.js) ----------
-  const safetyOf = (d) => (d.countryId === "kr" ? null : SAFETY[d.countryId] || { main: null, max: null });
+  // ---------- 외교부 여행경보 (safety.js + 공식 자동 갱신) ----------
   const lvKey = (l) => ({ 0: "l0", 1: "l1", 2: "l2", 2.5: "l25", 3: "l3", 4: "l4" }[l] || "unknown");
   const lvCls = (l) => (l == null ? "unk" : l >= 4 ? "l4" : l >= 3 ? "l3" : l >= 2.5 ? "l25" : l >= 2 ? "l2" : l >= 1 ? "l1" : "l0");
   const safeUrl = (sf) => (sf?.id ? `https://www.0404.go.kr/ntnSafetyInfo/${sf.id}/detail` : "https://www.0404.go.kr/ntnSafetyInfo/list");
   // 외교부 공식 데이터(advisories-mofa.json) — GitHub Actions가 매일 data.go.kr에서 받아 올려요.
-  // 파일이 아직 없으면(인증키 미설정) OFFICIAL이 비어 있어 화면은 기존 그대로예요.
-  const OFFICIAL = {}; // ISO2 -> { max, special, updated, regions }
+  // 파일이 아직 없으면(인증키 미설정) OFFICIAL이 비어 있어 화면은 기존 수작업 데이터 그대로예요.
+  const OFFICIAL = {}; // ISO2 -> { base, max, special, updated, regions }
   let OFFICIAL_DATE = ""; // 파일 전체 자동 갱신일(국가별 기준일이 없을 때 받침값)
   async function loadOfficial() {
     try {
@@ -343,6 +342,30 @@
     } catch { /* 파일 없음 → 무시 */ }
   }
   const officialOf = (d) => (d.countryId === "kr" ? null : OFFICIAL[countryCode(d.countryId)] || null);
+  // 공식 데이터의 전국 공통단계(baseline). base 필드가 없으면(구버전 파일) regions의 "전체" 항목에서 유도.
+  const offBase = (off) => {
+    if (!off) return null;
+    if (Number.isFinite(off.base)) return off.base;
+    const whole = (off.regions || []).filter((r) => /전체|전역|whole|entire|all|nation/i.test(r.region || ""));
+    return whole.length ? Math.max(...whole.map((r) => Number(r.lvl) || 0)) : 0;
+  };
+  // 수작업(safety.js) + 공식(advisories-mofa.json) 병합:
+  //  - 둘 다 있으면 더 높은 단계 채택(과소경보 방지) + 수작업의 지역 설명·링크 유지
+  //  - 공식만 있으면 공식 baseline/max 로 채움(수작업에 없던 나라도 단계 표시)
+  const safetyOf = (d) => {
+    if (d.countryId === "kr") return null;
+    const cur = SAFETY[d.countryId] || null;
+    const off = officialOf(d);
+    if (!cur && !off) return { main: null, max: null };
+    const mains = [cur && cur.main != null ? cur.main : null, offBase(off)].filter((v) => v != null);
+    const maxes = [cur && cur.max != null ? cur.max : null, off && Number.isFinite(off.max) ? off.max : null].filter((v) => v != null);
+    return {
+      ...(cur || {}),
+      main: mains.length ? Math.max(...mains) : null,
+      max: maxes.length ? Math.max(...maxes) : null,
+      officialOnly: !cur && !!off,
+    };
+  };
   // 카드에 붙이는 경고 (주요 도시가 특별여행주의보 이상이거나, 나라 안에 3단계 이상 지역이 있으면)
   function safeBadge(d, forCountry) {
     const sf = safetyOf(d);
