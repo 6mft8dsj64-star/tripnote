@@ -36,12 +36,13 @@
 - [x] 매일 자동 확인: 예약 작업 "TripNote 여행경보 매일 확인 (이 대화)" (매일 한국 시간 05:47, 저장소가 연결된 작업 대화에서 실행) → 바뀐 경보 반영, 확인 날짜 갱신, main에 자동 커밋
   - 2026-11-24: 처음 만든 예약 작업은 저장소가 연결되지 않은 새 세션에서 돌아 push가 403으로 거절돼서, 작업 대화에서 실행되게 다시 만들었어요
   - 2026-11-24: 저장소를 저장한 새 환경("tripnote")에서 도는 예약 작업도 시험해 봤지만 똑같이 403 → 지움. 새 세션 예약 작업은 현재 저장소에 push할 수 없음
-- [~] 외교부 공식 여행경보 API + GitHub Actions 자동 갱신 (은행 환율처럼 GitHub가 직접 커밋)
-  - [x] **1단계(2026-12-17):** 봇 `scripts/fetch-mofa-advisories.mjs` + 워크플로 `.github/workflows/mofa-advisories.yml` 작성. `getTravelAlarmList2`(전 국가 현재 단계)+조정이력을 받아 정규화 `advisories-mofa.json` 생성. 파서/정규화 자체 테스트 28/28 통과(JSON·XML·필드 유연 매칭)
-  - [ ] **회원님 할 일:** 공공데이터포털(data.go.kr)에서 "외교부_국가·지역별 여행경보" 활용신청 → '일반 인증키(Decoding)'를 GitHub 저장소 Settings → Secrets → Actions `MOFA_API_KEY`로 저장 → Actions 탭 "외교부 여행경보 갱신" Run workflow
-  - [x] **2단계 사이트 표시(2026-12-17):** app.js가 `advisories-mofa.json`을 ISO 코드로 읽어 상세 블록에 "외교부 공식(자동 갱신): 최고 N단계 · 기준일" 한 줄 추가(15개 언어). 파일 없으면 기존 그대로(무동작), 카드 배지는 사람이 검증한 `safety.js` 그대로 유지. 브라우저 테스트 7/7 통과(파일 유무·한·영)
-  - [ ] **3단계(키 저장·첫 실행 후):** Actions 로그의 '샘플 항목 키'로 실제 필드명 확정 → 필요시 pick() 후보 보정 → 공식 단계로 카드 배지·main 단계까지 확장할지 검토
-- [ ] (선택) 공공데이터포털 "외교부_국가·지역별 여행경보" API 키로 사이트에서 직접 실시간 조회
+- [x] 외교부 공식 여행경보 API + GitHub Actions 자동 갱신 **(가동 중, 2026-12-17)** — 은행 환율처럼 GitHub가 직접 커밋
+  - [x] **1단계:** 봇 `scripts/fetch-mofa-advisories.mjs` + 워크플로 `.github/workflows/mofa-advisories.yml`. `getTravelAlarmList2`로 전 국가 현재 단계를 받아 ISO2로 정규화 → `advisories-mofa.json`. 파서 자체 테스트 28/28 통과
+  - [x] **회원님 할 일 완료:** data.go.kr '일반 인증키(Decoding)'를 GitHub Secret `MOFA_API_KEY`로 저장 → 첫 실행 성공
+  - [x] **2단계 사이트 표시:** app.js가 `advisories-mofa.json`을 ISO 코드로 읽어 상세 블록에 "외교부 공식(자동 갱신): 최고 N단계 · 기준일" 한 줄 추가(15개 언어). 파일 없으면 무동작, 카드 배지는 사람이 검증한 `safety.js` 유지. 실데이터 브라우저 테스트 6/6 통과
+  - [x] **3단계 실제 필드 확정:** `country_iso_alp2`·`alarm_lvl`·`country_nm`/`country_eng_nm`·`region_ty`·`written_dt` 확인. 성공코드는 `"0"`(정상), https 우선·http 폴백. 첫 수집 결과 **146개국·211행**(단계분포 1단계40·2단계34·3단계48·4단계24). ⚠️ 목록 API는 국가별 기준일(written_dt)이 비어 있어 **파일 전체 갱신일**을 기준일로 표시
+  - 매일 06:17 KST 자동 실행(`workflow_dispatch`로 수동 실행도 가능). 변경 있을 때만 `advisories-mofa.json` 커밋
+- [ ] (선택·검토) 공식 단계로 카드 배지·main 단계까지 확장할지, 특별여행주의보(별도 데이터셋 15076244) 추가할지
 - [ ] (선택) 나라별 치안 팁(소매치기·사기 유형 등) 추가
 
 ## 숙소·생활비·일정·달력 개편 (2026-11-26)
