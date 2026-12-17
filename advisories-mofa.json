@@ -6,7 +6,7 @@
   "countries": 146,
   "rows": 211,
   "adjustments": 0,
-  "special": 0,
+  "special": 197,
   "bans": 0
  },
  "countries": {
@@ -15,7 +15,7 @@
    "en": "Ghana",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -30,7 +30,7 @@
    "en": "Gabon",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -45,7 +45,7 @@
    "en": "Guyana",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -60,7 +60,7 @@
    "en": "Gambia",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -75,7 +75,7 @@
    "en": "Guatemala",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -90,7 +90,7 @@
    "en": "Greece",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -105,7 +105,7 @@
    "en": "Guinea",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -120,7 +120,7 @@
    "en": "Guinea-Bissau",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -135,7 +135,7 @@
    "en": "Namibia",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -150,7 +150,7 @@
    "en": "Nauru",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -165,7 +165,7 @@
    "en": "Nigeria",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -185,7 +185,7 @@
    "en": "South Sudan",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -200,7 +200,7 @@
    "en": "South Africa",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -215,7 +215,7 @@
    "en": "Niger",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -235,7 +235,7 @@
    "en": "Nicaragua",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -250,7 +250,7 @@
    "en": "Denmark",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -265,7 +265,7 @@
    "en": "Dominican Republic",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -280,7 +280,7 @@
    "en": "Timor-Leste",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -295,7 +295,7 @@
    "en": "Laos",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -315,7 +315,7 @@
    "en": "Liberia",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -330,7 +330,7 @@
    "en": "Russia",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -350,7 +350,7 @@
    "en": "Lebanon",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -370,7 +370,7 @@
    "en": "Lesotho",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -385,7 +385,7 @@
    "en": "Romania",
    "base": 0,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -400,7 +400,7 @@
    "en": "Rwanda",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -420,7 +420,7 @@
    "en": "Libya",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -435,7 +435,7 @@
    "en": "Lithuania",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -450,7 +450,7 @@
    "en": "Liechtenstein",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -465,7 +465,7 @@
    "en": "Madagascar",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -480,7 +480,7 @@
    "en": "Marshall Islands",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -495,7 +495,7 @@
    "en": "Federated States of Micronesia",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -510,7 +510,7 @@
    "en": "Malawi",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -525,7 +525,7 @@
    "en": "Malaysia",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -550,7 +550,7 @@
    "en": "Mali",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -565,7 +565,7 @@
    "en": "Mexico",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -585,7 +585,7 @@
    "en": "Morocco",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -610,7 +610,7 @@
    "en": "Mauritania",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -630,7 +630,7 @@
    "en": "Mozambique",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -650,7 +650,7 @@
    "en": "Maldives",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -665,7 +665,7 @@
    "en": "Malta",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -680,7 +680,7 @@
    "en": "Mongolia",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -695,7 +695,7 @@
    "en": "Myanmar",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -715,7 +715,7 @@
    "en": "United States of America",
    "base": 0,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -730,7 +730,7 @@
    "en": "Vanuatu",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -745,7 +745,7 @@
    "en": "Bahrain",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -760,7 +760,7 @@
    "en": "Bangladesh",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -780,7 +780,7 @@
    "en": "Benin",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -800,7 +800,7 @@
    "en": "Venezuela",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -815,7 +815,7 @@
    "en": "Vietnam",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -830,7 +830,7 @@
    "en": "Belgium",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -845,7 +845,7 @@
    "en": "Belarus",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -865,7 +865,7 @@
    "en": "Belize",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -880,7 +880,7 @@
    "en": "Bosnia-Herzegovina",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -895,7 +895,7 @@
    "en": "Botswana",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -910,7 +910,7 @@
    "en": "Bolivia",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -925,7 +925,7 @@
    "en": "Burundi",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -945,7 +945,7 @@
    "en": "Burkina Faso",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -960,7 +960,7 @@
    "en": "Bhutan",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -975,7 +975,7 @@
    "en": "Brazil",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -990,7 +990,7 @@
    "en": "Saudi Arabia",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1005,7 +1005,7 @@
    "en": "Cyprus",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1030,7 +1030,7 @@
    "en": "San Marino",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1045,7 +1045,7 @@
    "en": "Sâo Tomé & Principe",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1060,7 +1060,7 @@
    "en": "Senegal",
    "base": 0,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1075,7 +1075,7 @@
    "en": "Somalia",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1090,7 +1090,7 @@
    "en": "Solomon Islands",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1105,7 +1105,7 @@
    "en": "Sudan",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1120,7 +1120,7 @@
    "en": "Suriname",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1135,7 +1135,7 @@
    "en": "Sri Lanka",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1150,7 +1150,7 @@
    "en": "Swiss",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1165,7 +1165,7 @@
    "en": "Spain",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1180,7 +1180,7 @@
    "en": "Slovenia",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1195,7 +1195,7 @@
    "en": "Syria",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1215,7 +1215,7 @@
    "en": "Sierra Leone",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1230,7 +1230,7 @@
    "en": "United Arab Emirates : UAE",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1245,7 +1245,7 @@
    "en": "Armenia",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1270,7 +1270,7 @@
    "en": "Argentina",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1285,7 +1285,7 @@
    "en": "Iceland",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1300,7 +1300,7 @@
    "en": "Haiti",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1315,7 +1315,7 @@
    "en": "Azerbaijan",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1340,7 +1340,7 @@
    "en": "Afghanistan",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1355,7 +1355,7 @@
    "en": "Albania",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1370,7 +1370,7 @@
    "en": "Algeria",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1395,7 +1395,7 @@
    "en": "Angola",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1410,7 +1410,7 @@
    "en": "Eritrea",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1430,7 +1430,7 @@
    "en": "Eswatini",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1445,7 +1445,7 @@
    "en": "Ecuador",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1465,7 +1465,7 @@
    "en": "Ethiopia",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1485,7 +1485,7 @@
    "en": "El Salvador",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1500,7 +1500,7 @@
    "en": "United Kingdom",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1515,7 +1515,7 @@
    "en": "Yemen",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1530,7 +1530,7 @@
    "en": "Oman",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1545,7 +1545,7 @@
    "en": "Austria",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1560,7 +1560,7 @@
    "en": "Honduras",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1575,7 +1575,7 @@
    "en": "Jordan",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1590,7 +1590,7 @@
    "en": "Ukraine",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1605,7 +1605,7 @@
    "en": "Iraq",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1620,7 +1620,7 @@
    "en": "Iran",
    "base": 4,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1635,7 +1635,7 @@
    "en": "Israel",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1655,7 +1655,7 @@
    "en": "Egypt",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1680,7 +1680,7 @@
    "en": "Italia",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1695,7 +1695,7 @@
    "en": "India",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1715,7 +1715,7 @@
    "en": "Indonesia",
    "base": 0,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1735,7 +1735,7 @@
    "en": "Japan",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1750,7 +1750,7 @@
    "en": "Jamaica",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1770,7 +1770,7 @@
    "en": "Zambia",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1785,7 +1785,7 @@
    "en": "Equatorial Guinea",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1800,7 +1800,7 @@
    "en": "Georgia",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1820,7 +1820,7 @@
    "en": "China",
    "base": 0,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1835,7 +1835,7 @@
    "en": "Central African Republic",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1850,7 +1850,7 @@
    "en": "Djibouti",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1870,7 +1870,7 @@
    "en": "Zimbabwe",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1885,7 +1885,7 @@
    "en": "Chad",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1900,7 +1900,7 @@
    "en": "Chile",
    "base": 0,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1920,7 +1920,7 @@
    "en": "Cameroon",
    "base": 2,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1940,7 +1940,7 @@
    "en": "Qatar",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1955,7 +1955,7 @@
    "en": "Cambodia",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -1980,7 +1980,7 @@
    "en": "Kenya",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2000,7 +2000,7 @@
    "en": "Comoros",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2015,7 +2015,7 @@
    "en": "Kosovo",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2035,7 +2035,7 @@
    "en": "Costa Rica",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2050,7 +2050,7 @@
    "en": "Côte D'Ivoire",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2070,7 +2070,7 @@
    "en": "Colombia",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2090,7 +2090,7 @@
    "en": "Congo",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2105,7 +2105,7 @@
    "en": "Democratic Republic of Congo",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2125,7 +2125,7 @@
    "en": "Kuwait",
    "base": 3,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2140,7 +2140,7 @@
    "en": "Kiribati",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2155,7 +2155,7 @@
    "en": "Tajikistan",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2175,7 +2175,7 @@
    "en": "Tanzania",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2195,7 +2195,7 @@
    "en": "Thailand",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2220,7 +2220,7 @@
    "en": "Togo",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2235,7 +2235,7 @@
    "en": "Turkmenistan",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2250,7 +2250,7 @@
    "en": "Tunisia",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2275,7 +2275,7 @@
    "en": "Republic of Turkiye",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2300,7 +2300,7 @@
    "en": "Trinidad & Tobago",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2315,7 +2315,7 @@
    "en": "Panama",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2335,7 +2335,7 @@
    "en": "Paraguay",
    "base": 2,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2350,7 +2350,7 @@
    "en": "Pakistan",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2375,7 +2375,7 @@
    "en": "Papua New Guinea : PNG",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2395,7 +2395,7 @@
    "en": "Palestine",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2415,7 +2415,7 @@
    "en": "Peru",
    "base": 0,
    "max": 3,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2435,7 +2435,7 @@
    "en": "Poland",
    "base": 0,
    "max": 2,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2455,7 +2455,7 @@
    "en": "France",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2470,7 +2470,7 @@
    "en": "Fiji",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2485,7 +2485,7 @@
    "en": "Philippines",
    "base": 0,
    "max": 4,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2515,7 +2515,7 @@
    "en": "Hongkong",
    "base": 1,
    "max": 1,
-   "special": false,
+   "special": true,
    "updated": "",
    "regions": [
     {
@@ -2527,7 +2527,1387 @@
   }
  },
  "adjustments": [],
- "special": [],
+ "special": [
+  {
+   "iso": "GH",
+   "country": "가나",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GA",
+   "country": "가봉",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GY",
+   "country": "가이아나",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GM",
+   "country": "감비아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GT",
+   "country": "과테말라",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GD",
+   "country": "그레나다",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GR",
+   "country": "그리스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GN",
+   "country": "기니",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GW",
+   "country": "기니비사우",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NA",
+   "country": "나미비아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NR",
+   "country": "나오에로",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NG",
+   "country": "나이지리아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SS",
+   "country": "남수단",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ZA",
+   "country": "남아프리카공화국",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NL",
+   "country": "네덜란드",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NP",
+   "country": "네팔연방",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NO",
+   "country": "노르웨이",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NZ",
+   "country": "뉴질랜드",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NU",
+   "country": "니우에",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NE",
+   "country": "니제르",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "NI",
+   "country": "니카라과",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TW",
+   "country": "대만",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "DK",
+   "country": "덴마크",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "DO",
+   "country": "도미니카공화국",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "DM",
+   "country": "도미니카연방",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "DE",
+   "country": "독일",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TL",
+   "country": "동티모르",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LA",
+   "country": "라오스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LR",
+   "country": "라이베리아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LV",
+   "country": "라트비아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "RU",
+   "country": "러시아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LB",
+   "country": "레바논",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LS",
+   "country": "레소토",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "RO",
+   "country": "루마니아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LU",
+   "country": "룩셈부르크",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "RW",
+   "country": "르완다",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LY",
+   "country": "리비아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LT",
+   "country": "리투아니아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LI",
+   "country": "리히텐슈타인",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MG",
+   "country": "마다가스카르",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MH",
+   "country": "마셜제도",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "FM",
+   "country": "마이크로네시아연방",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MW",
+   "country": "말라위",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MY",
+   "country": "말레이시아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ML",
+   "country": "말리",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MX",
+   "country": "멕시코",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MC",
+   "country": "모나코",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MA",
+   "country": "모로코",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MU",
+   "country": "모리셔스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MR",
+   "country": "모리타니아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MZ",
+   "country": "모잠비크",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ME",
+   "country": "몬테네그로",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MD",
+   "country": "몰도바",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MV",
+   "country": "몰디브",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MT",
+   "country": "몰타",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MN",
+   "country": "몽골",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MM",
+   "country": "미얀마",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "US",
+   "country": "미합중국",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "VU",
+   "country": "바누아투",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BH",
+   "country": "바레인",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BB",
+   "country": "바베이도스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BS",
+   "country": "바하마",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BD",
+   "country": "방글라데시",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BJ",
+   "country": "베냉",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "VE",
+   "country": "베네수엘라볼리바르",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "VN",
+   "country": "베트남",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BE",
+   "country": "벨기에",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BY",
+   "country": "벨라루스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BZ",
+   "country": "벨리즈",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BA",
+   "country": "보스니아헤르체고비나",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BW",
+   "country": "보츠와나",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BO",
+   "country": "볼리비아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BI",
+   "country": "부룬디",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BF",
+   "country": "부르키나파소",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BT",
+   "country": "부탄",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "MK",
+   "country": "북마케도니아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BG",
+   "country": "불가리아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BR",
+   "country": "브라질",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "BN",
+   "country": "브루나이",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "WS",
+   "country": "사모아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SA",
+   "country": "사우디아라비아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CY",
+   "country": "사이프러스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SM",
+   "country": "산마리노",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ST",
+   "country": "상투메프린시페",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SN",
+   "country": "세네갈",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "RS",
+   "country": "세르비아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SC",
+   "country": "세이셸",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LC",
+   "country": "세인트루시아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "VC",
+   "country": "세인트빈센트그레나딘",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "KN",
+   "country": "세인트키츠네비스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SO",
+   "country": "소말리아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SB",
+   "country": "솔로몬제도",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SD",
+   "country": "수단",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SR",
+   "country": "수리남",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "LK",
+   "country": "스리랑카",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SE",
+   "country": "스웨덴",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CH",
+   "country": "스위스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ES",
+   "country": "스페인",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SK",
+   "country": "슬로바키아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SI",
+   "country": "슬로베니아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SY",
+   "country": "시리아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SL",
+   "country": "시에라리온",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SG",
+   "country": "싱가포르",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AE",
+   "country": "아랍에미리트",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AM",
+   "country": "아르메니아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AR",
+   "country": "아르헨티나",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "IS",
+   "country": "아이슬란드",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "HT",
+   "country": "아이티",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "IE",
+   "country": "아일랜드",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AZ",
+   "country": "아제르바이잔",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AF",
+   "country": "아프가니스탄",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AD",
+   "country": "안도라",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AL",
+   "country": "알바니아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "DZ",
+   "country": "알제리",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AO",
+   "country": "앙골라",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AG",
+   "country": "앤티가바부다",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ER",
+   "country": "에리트레아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SZ",
+   "country": "에스와티니",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "EE",
+   "country": "에스토니아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "EC",
+   "country": "에콰도르",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ET",
+   "country": "에티오피아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "SV",
+   "country": "엘살바도르",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GB",
+   "country": "영국",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "YE",
+   "country": "예멘",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "OM",
+   "country": "오만",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AT",
+   "country": "오스트리아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "HN",
+   "country": "온두라스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "JO",
+   "country": "요르단",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "UG",
+   "country": "우간다",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "UY",
+   "country": "우루과이",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "UZ",
+   "country": "우즈베키스탄",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "UA",
+   "country": "우크라이나",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "IQ",
+   "country": "이라크",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "IR",
+   "country": "이란",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "IL",
+   "country": "이스라엘",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "EG",
+   "country": "이집트",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "IT",
+   "country": "이탈리아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "IN",
+   "country": "인도",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ID",
+   "country": "인도네시아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "JP",
+   "country": "일본",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "JM",
+   "country": "자메이카",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ZM",
+   "country": "잠비아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GQ",
+   "country": "적도기니",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "GE",
+   "country": "조지아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CN",
+   "country": "중국",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CF",
+   "country": "중앙아프리카",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "DJ",
+   "country": "지부티",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "ZW",
+   "country": "짐바브웨",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TD",
+   "country": "차드",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CZ",
+   "country": "체코",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CL",
+   "country": "칠레",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CM",
+   "country": "카메룬",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CV",
+   "country": "카보베르데",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "KZ",
+   "country": "카자흐스탄",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "QA",
+   "country": "카타르",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "KH",
+   "country": "캄보디아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CA",
+   "country": "캐나다",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "KE",
+   "country": "케냐",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "KM",
+   "country": "코모로",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "XK",
+   "country": "코소보",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CR",
+   "country": "코스타리카",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CI",
+   "country": "코트디부아르",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CO",
+   "country": "콜롬비아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CG",
+   "country": "콩고",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CD",
+   "country": "콩고민주공화국",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CU",
+   "country": "쿠바",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "KW",
+   "country": "쿠웨이트",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "CK",
+   "country": "쿡제도",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "HR",
+   "country": "크로아티아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "KG",
+   "country": "키르기즈공화국",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "KI",
+   "country": "키리바시",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TJ",
+   "country": "타지키스탄",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TZ",
+   "country": "탄자니아",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TH",
+   "country": "태국",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TG",
+   "country": "토고",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TO",
+   "country": "통가",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TM",
+   "country": "투르크메니스탄",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TV",
+   "country": "투발루",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TN",
+   "country": "튀니지",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TR",
+   "country": "튀르키예공화국",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "TT",
+   "country": "트리니다드토바고",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PA",
+   "country": "파나마",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PY",
+   "country": "파라과이",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PK",
+   "country": "파키스탄",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PG",
+   "country": "파푸아뉴기니",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PW",
+   "country": "팔라우",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PS",
+   "country": "팔레스타인",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PE",
+   "country": "페루",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PT",
+   "country": "포르투갈",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PL",
+   "country": "폴란드",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "FR",
+   "country": "프랑스",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "FJ",
+   "country": "피지",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "FI",
+   "country": "핀란드",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "PH",
+   "country": "필리핀",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "HU",
+   "country": "헝가리",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "AU",
+   "country": "호주",
+   "region": "",
+   "from": "",
+   "to": ""
+  },
+  {
+   "iso": "HK",
+   "country": "홍콩",
+   "region": "",
+   "from": "",
+   "to": ""
+  }
+ ],
  "bans": [],
- "fetchedAt": "2026-12-17T01:50:49.462Z"
+ "fetchedAt": "2026-12-17T01:59:30.863Z"
 }
