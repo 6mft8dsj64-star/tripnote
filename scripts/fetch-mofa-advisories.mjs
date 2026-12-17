@@ -1,6 +1,9 @@
 // 외교부(공공데이터포털) 여행경보 데이터를 받아 advisories-mofa.json 으로 저장해요 (GitHub Actions에서 실행).
-// 출처: data.go.kr "외교부_국가·지역별 여행경보" (TravelAlarmService2/getTravelAlarmList2)
-//        + "여행경보조정"(getTravelAlarmAdjustList2, 있으면)
+// 출처: data.go.kr "외교부_국가·지역별 여행경보"(TravelAlarmService2/getTravelAlarmList2) — 개인 활용신청 가능.
+//   추가(데이터셋별 별도 활용신청 필요, 승인되면 자동 반영):
+//     - 특별여행주의보 15076244 (SptravelWarningServiceV2/getSptravelWarningListV2)
+//     - 여행금지 15000504 (TravelBanService/getTravelBanList)
+//     - 변경 이력 15059195 (CountryWarningHistoryService/getCountryHistoryList) ※ 공공기관만 신청 가능
 //
 // 이 컨테이너에서는 data.go.kr 접속이 막혀 있어 로컬에서 실제 호출 테스트는 안 돼요 → GitHub Actions(해외 서버)에서 돌아요.
 // 대신 파싱/정규화 함수는 내보내서(export) 가짜 샘플로 자체 테스트해요(scripts/test-mofa.mjs).
@@ -190,11 +193,10 @@ async function main() {
   });
   const adjustments = hist.items.sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 60);
 
-  // 3) 특별여행주의보(데이터셋 15076244) → 2.5단계 표시용. 경로 미확인이라 후보를 시도(승인 후 로그로 확정).
+  // 3) 특별여행주의보(데이터셋 15076244, SptravelWarningServiceV2) → 2.5단계 표시용.
   const spec = await probeService(svcKey, "특별여행주의보", "15076244", [
-    "SpcafrtrvlwarnService/getSpcafrtrvlwarnList",
-    "TravelAlarmService2/getSpecialTravelAlarmList2",
-    "SpecialTravelAlarmService/getSpecialTravelAlarmList",
+    "SptravelWarningServiceV2/getSptravelWarningListV2", // data.go.kr 15076244 공식 경로
+    "SptravelWarningService/getSptravelWarningList",
   ], (it) => {
     const x = {
       iso: pick(it, "country_iso_alp2", "countryisoalp2", "iso").toUpperCase(),
