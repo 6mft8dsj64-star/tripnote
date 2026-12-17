@@ -1,4 +1,22 @@
 I18N.add("id", {
+  // --- 추가: safe.note + 관리자 문의함(inbox) ---
+  "safe.note": "Catatan: {p}",
+  "inbox.btn": "📥 Kotak masuk",
+  "inbox.title": "Kotak masuk",
+  "inbox.empty": "Belum ada pesan.",
+  "inbox.new": "Baru",
+  "inbox.done": "Selesai",
+  "inbox.markDone": "Tandai selesai",
+  "inbox.reopen": "Buka lagi",
+  "inbox.del": "Hapus",
+  "inbox.confirmDel": "Ketuk lagi untuk menghapus",
+  "inbox.from": "Dari",
+  "inbox.guest": "Tamu",
+  "inbox.noEmail": "Tanpa email",
+  "inbox.count": "Total {n} · {m} baru",
+  "inbox.fail": "Tidak dapat memuat kotak masuk. ({c})",
+  "inbox.translate": "Terjemahkan",
+
   "doc.title": "TripNote · Perencana perjalanan", brand: "✈️ TripNote", approx: "≈", free: "Gratis", remove: "Hapus", close: "Tutup",
   "visa.label": "Paspor Korea",
   "region.ea": "Asia Timur", "region.sea": "Asia Tenggara", "region.sa": "Asia Selatan", "region.ca": "Asia Tengah", "region.me": "Timur Tengah",

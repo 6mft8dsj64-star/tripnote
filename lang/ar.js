@@ -1,4 +1,22 @@
 I18N.add("ar", {
+  // --- 추가: safe.note + 관리자 문의함(inbox) ---
+  "safe.note": "ملاحظة: {p}",
+  "inbox.btn": "📥 الرسائل",
+  "inbox.title": "الرسائل",
+  "inbox.empty": "لا توجد رسائل بعد.",
+  "inbox.new": "جديد",
+  "inbox.done": "تمت المعالجة",
+  "inbox.markDone": "وضع علامة كمعالَج",
+  "inbox.reopen": "إعادة الفتح",
+  "inbox.del": "حذف",
+  "inbox.confirmDel": "اضغط مرة أخرى للحذف",
+  "inbox.from": "من",
+  "inbox.guest": "زائر",
+  "inbox.noEmail": "لا بريد إلكتروني",
+  "inbox.count": "{n} إجمالاً · {m} جديدة",
+  "inbox.fail": "تعذّر تحميل صندوق الرسائل. ({c})",
+  "inbox.translate": "ترجمة",
+
   "doc.title": "TripNote · مخطط الرحلات", brand: "✈️ TripNote", approx: "≈", free: "مجاني", remove: "إزالة", close: "إغلاق",
   "visa.label": "جواز السفر الكوري",
   "region.ea": "شرق آسيا", "region.sea": "جنوب شرق آسيا", "region.sa": "جنوب آسيا", "region.ca": "آسيا الوسطى", "region.me": "الشرق الأوسط",

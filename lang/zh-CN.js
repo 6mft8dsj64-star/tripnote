@@ -1,4 +1,22 @@
 I18N.add("zh-CN", {
+  // --- 추가: safe.note + 관리자 문의함(inbox) ---
+  "safe.note": "备注：{p}",
+  "inbox.btn": "📥 来信",
+  "inbox.title": "来信",
+  "inbox.empty": "暂无来信。",
+  "inbox.new": "新",
+  "inbox.done": "已处理",
+  "inbox.markDone": "标记为已处理",
+  "inbox.reopen": "重新打开",
+  "inbox.del": "删除",
+  "inbox.confirmDel": "再次点击删除",
+  "inbox.from": "发件人",
+  "inbox.guest": "未登录用户",
+  "inbox.noEmail": "无邮箱",
+  "inbox.count": "共 {n} 条 · {m} 条新",
+  "inbox.fail": "无法加载来信。({c})",
+  "inbox.translate": "翻译",
+
   "doc.title": "旅行笔记 · 行程规划", brand: "✈️ 旅行笔记", approx: "约", free: "免费", remove: "删除", close: "关闭",
   "visa.label": "韩国护照",
   "region.ea": "东亚", "region.sea": "东南亚", "region.sa": "南亚", "region.ca": "中亚", "region.me": "中东",

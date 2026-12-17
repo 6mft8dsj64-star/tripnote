@@ -1,4 +1,22 @@
 I18N.add("ja", {
+  // --- 추가: safe.note + 관리자 문의함(inbox) ---
+  "safe.note": "参考: {p}",
+  "inbox.btn": "📥 問い合わせ",
+  "inbox.title": "問い合わせ",
+  "inbox.empty": "まだ問い合わせはありません。",
+  "inbox.new": "新規",
+  "inbox.done": "対応済み",
+  "inbox.markDone": "対応済みにする",
+  "inbox.reopen": "再開",
+  "inbox.del": "削除",
+  "inbox.confirmDel": "もう一度押すと削除",
+  "inbox.from": "差出人",
+  "inbox.guest": "未ログインユーザー",
+  "inbox.noEmail": "メールなし",
+  "inbox.count": "全{n}件 · 新規{m}件",
+  "inbox.fail": "問い合わせを読み込めませんでした。({c})",
+  "inbox.translate": "翻訳を見る",
+
   "doc.title": "トリップノート · 旅行プランナー", brand: "✈️ トリップノート", approx: "約", free: "無料", remove: "削除", close: "閉じる",
   "visa.label": "韓国パスポート基準",
   "region.ea": "東アジア", "region.sea": "東南アジア", "region.sa": "南アジア", "region.ca": "中央アジア", "region.me": "中東",

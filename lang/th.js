@@ -1,4 +1,22 @@
 I18N.add("th", {
+  // --- 추가: safe.note + 관리자 문의함(inbox) ---
+  "safe.note": "หมายเหตุ: {p}",
+  "inbox.btn": "📥 กล่องข้อความ",
+  "inbox.title": "กล่องข้อความ",
+  "inbox.empty": "ยังไม่มีข้อความ",
+  "inbox.new": "ใหม่",
+  "inbox.done": "จัดการแล้ว",
+  "inbox.markDone": "ทำเครื่องหมายว่าจัดการแล้ว",
+  "inbox.reopen": "เปิดอีกครั้ง",
+  "inbox.del": "ลบ",
+  "inbox.confirmDel": "แตะอีกครั้งเพื่อลบ",
+  "inbox.from": "จาก",
+  "inbox.guest": "ผู้ใช้ที่ไม่ได้เข้าสู่ระบบ",
+  "inbox.noEmail": "ไม่มีอีเมล",
+  "inbox.count": "ทั้งหมด {n} · ใหม่ {m}",
+  "inbox.fail": "โหลดกล่องข้อความไม่ได้ ({c})",
+  "inbox.translate": "แปล",
+
   "doc.title": "TripNote · วางแผนเที่ยว", brand: "✈️ TripNote", approx: "≈", free: "ฟรี", remove: "ลบ", close: "ปิด",
   "visa.label": "หนังสือเดินทางเกาหลี",
   "region.ea": "เอเชียตะวันออก", "region.sea": "เอเชียตะวันออกเฉียงใต้", "region.sa": "เอเชียใต้", "region.ca": "เอเชียกลาง", "region.me": "ตะวันออกกลาง",

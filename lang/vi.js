@@ -1,4 +1,22 @@
 I18N.add("vi", {
+  // --- 추가: safe.note + 관리자 문의함(inbox) ---
+  "safe.note": "Lưu ý: {p}",
+  "inbox.btn": "📥 Hộp thư",
+  "inbox.title": "Hộp thư",
+  "inbox.empty": "Chưa có tin nhắn nào.",
+  "inbox.new": "Mới",
+  "inbox.done": "Đã xử lý",
+  "inbox.markDone": "Đánh dấu đã xử lý",
+  "inbox.reopen": "Mở lại",
+  "inbox.del": "Xóa",
+  "inbox.confirmDel": "Nhấn lần nữa để xóa",
+  "inbox.from": "Từ",
+  "inbox.guest": "Khách",
+  "inbox.noEmail": "Không có email",
+  "inbox.count": "Tổng {n} · {m} mới",
+  "inbox.fail": "Không tải được hộp thư. ({c})",
+  "inbox.translate": "Dịch",
+
   "doc.title": "TripNote · Lập kế hoạch du lịch", brand: "✈️ TripNote", approx: "≈", free: "Miễn phí", remove: "Xóa", close: "Đóng",
   "visa.label": "Hộ chiếu Hàn Quốc",
   "region.ea": "Đông Á", "region.sea": "Đông Nam Á", "region.sa": "Nam Á", "region.ca": "Trung Á", "region.me": "Trung Đông",

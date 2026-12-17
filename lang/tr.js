@@ -1,4 +1,22 @@
 I18N.add("tr", {
+  // --- 추가: safe.note + 관리자 문의함(inbox) ---
+  "safe.note": "Not: {p}",
+  "inbox.btn": "📥 Gelen kutusu",
+  "inbox.title": "Gelen kutusu",
+  "inbox.empty": "Henüz mesaj yok.",
+  "inbox.new": "Yeni",
+  "inbox.done": "Tamamlandı",
+  "inbox.markDone": "Tamamlandı olarak işaretle",
+  "inbox.reopen": "Yeniden aç",
+  "inbox.del": "Sil",
+  "inbox.confirmDel": "Silmek için tekrar dokun",
+  "inbox.from": "Gönderen",
+  "inbox.guest": "Misafir",
+  "inbox.noEmail": "E-posta yok",
+  "inbox.count": "Toplam {n} · {m} yeni",
+  "inbox.fail": "Gelen kutusu yüklenemedi. ({c})",
+  "inbox.translate": "Çevir",
+
   "doc.title": "TripNote · Seyahat planlayıcı", brand: "✈️ TripNote", approx: "≈", free: "Ücretsiz", remove: "Kaldır", close: "Kapat",
   "visa.label": "Kore pasaportu",
   "region.ea": "Doğu Asya", "region.sea": "Güneydoğu Asya", "region.sa": "Güney Asya", "region.ca": "Orta Asya", "region.me": "Orta Doğu",

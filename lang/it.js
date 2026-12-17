@@ -1,4 +1,22 @@
 I18N.add("it", {
+  // --- 추가: safe.note + 관리자 문의함(inbox) ---
+  "safe.note": "Nota: {p}",
+  "inbox.btn": "📥 Messaggi",
+  "inbox.title": "Messaggi",
+  "inbox.empty": "Ancora nessun messaggio.",
+  "inbox.new": "Nuovo",
+  "inbox.done": "Gestito",
+  "inbox.markDone": "Segna come gestito",
+  "inbox.reopen": "Riapri",
+  "inbox.del": "Elimina",
+  "inbox.confirmDel": "Tocca di nuovo per eliminare",
+  "inbox.from": "Da",
+  "inbox.guest": "Ospite",
+  "inbox.noEmail": "Nessuna email",
+  "inbox.count": "{n} in totale · {m} nuovi",
+  "inbox.fail": "Impossibile caricare la posta. ({c})",
+  "inbox.translate": "Traduci",
+
   "doc.title": "TripNote · Pianificatore di viaggi", brand: "✈️ TripNote", approx: "≈", free: "Gratis", remove: "Rimuovi", close: "Chiudi",
   "visa.label": "Passaporto coreano",
   "region.ea": "Asia orientale", "region.sea": "Sud-est asiatico", "region.sa": "Asia meridionale", "region.ca": "Asia centrale", "region.me": "Medio Oriente",
