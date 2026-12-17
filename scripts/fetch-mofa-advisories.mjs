@@ -1,0 +1,147 @@
+// 외교부(공공데이터포털) 여행경보 데이터를 받아 advisories-mofa.json 으로 저장해요 (GitHub Actions에서 실행).
+// 출처: data.go.kr "외교부_국가·지역별 여행경보" (TravelAlarmService2/getTravelAlarmList2)
+//        + "여행경보조정"(getTravelAlarmAdjustList2, 있으면)
+//
+// 이 컨테이너에서는 data.go.kr 접속이 막혀 있어 로컬에서 실제 호출 테스트는 안 돼요 → GitHub Actions(해외 서버)에서 돌아요.
+// 대신 파싱/정규화 함수는 내보내서(export) 가짜 샘플로 자체 테스트해요(scripts/test-mofa.mjs).
+//
+// API 응답 필드명이 문서마다 조금씩 달라서, 키를 느슨하게(소문자·밑줄 제거) 맞춰 읽고,
+// 처음 한 번은 받은 원본 항목의 키를 로그로 찍어 확인할 수 있게 했어요.
+// 사이트는 이 스크립트가 만든 "정규화 JSON" 스키마만 보게 해서, API가 바뀌어도 화면 코드는 안 건드려요.
+import fs from "node:fs";
+import { fileURLToPath } from "node:url";
+
+export const OUT = "advisories-mofa.json";
+const BASE = "https://apis.data.go.kr/1262000";
+const kstDay = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+
+export const normKey = (k) => String(k).toLowerCase().replace(/[_\s]/g, "");
+// 항목 하나(객체)에서 여러 후보 필드명 중 먼저 있는 값을 꺼내요 (대소문자·밑줄 무시)
+export function pick(obj, ...cands) {
+  const map = {};
+  for (const [k, v] of Object.entries(obj)) map[normKey(k)] = v;
+  for (const c of cands) { const v = map[normKey(c)]; if (v !== undefined && v !== null && String(v).trim() !== "") return String(v).trim(); }
+  return "";
+}
+
+// 아주 작은 XML 파서(의존성 없이): <item>…</item> 블록들을 객체 배열로. (API가 JSON 대신 XML을 줄 때 대비)
+export function parseItemsXML(xml) {
+  const items = [];
+  const re = /<item>([\s\S]*?)<\/item>/g; let m;
+  while ((m = re.exec(xml))) {
+    const o = {}; const inner = m[1];
+    const fre = /<([A-Za-z0-9_]+)>([\s\S]*?)<\/\1>/g; let f;
+    while ((f = fre.exec(inner))) o[f[1]] = f[2].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").trim();
+    items.push(o);
+  }
+  const grab = (tag) => (xml.match(new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`)) || [])[1]?.trim();
+  return { items, resultCode: grab("resultCode"), resultMsg: grab("resultMsg"), totalCount: grab("totalCount") };
+}
+
+// JSON(표준 data.go.kr 모양) 또는 XML을 받아 { items, resultCode, resultMsg, totalCount } 로
+export function parseBody(text) {
+  const t = String(text).trim();
+  if (t.startsWith("{") || t.startsWith("[")) {
+    const j = JSON.parse(t);
+    const resp = j.response || j;
+    const header = resp.header || {};
+    const body = resp.body || resp;
+    let item = body?.items?.item ?? body?.items ?? body?.item ?? [];
+    if (!Array.isArray(item)) item = item ? [item] : [];
+    return { items: item, resultCode: header.resultCode ?? body.resultCode, resultMsg: header.resultMsg ?? body.resultMsg, totalCount: body.totalCount };
+  }
+  if (t.startsWith("<")) return parseItemsXML(t);
+  throw new Error(`알 수 없는 응답 형식: ${t.slice(0, 120)}`);
+}
+
+export const okCode = (c) => c === undefined || c === null || /^(00|0000|NORMAL)/i.test(String(c));
+
+// 경보 목록 원본 항목 배열 → 정규화 { countries, matched, latest }
+export function normalizeAlarms(items) {
+  const countries = {};
+  let latest = "", matched = 0;
+  for (const it of items) {
+    const iso = pick(it, "country_iso_alp2", "countryisoalp2", "isoCode", "ctryIsoCd", "country_iso").toUpperCase();
+    const lvl = Number(String(pick(it, "alarm_lvl", "alarmlvl", "almLvl", "dangerLevel", "level")).replace(/[^0-9]/g, ""));
+    const region = pick(it, "region_ty", "regionty", "region", "remark", "area");
+    const date = pick(it, "written_dt", "writtendt", "wrtDt", "regDt", "updt_dt").slice(0, 10);
+    const krName = pick(it, "country_nm", "countrynm", "ctryNm");
+    const enName = pick(it, "country_eng_nm", "countryengnm", "ctryEngNm");
+    if (!iso || !(lvl >= 0)) continue;
+    matched++;
+    if (date && date > latest) latest = date;
+    const special = /특별여행주의보|special/i.test(region);
+    const c = (countries[iso] ||= { kr: krName, en: enName, max: 0, special: false, updated: "", regions: [] });
+    if (krName && !c.kr) c.kr = krName;
+    if (enName && !c.en) c.en = enName;
+    if (lvl > c.max) c.max = lvl;
+    if (special) c.special = true;
+    if (date && date > c.updated) c.updated = date;
+    if (lvl > 0 || region) c.regions.push({ lvl, region: region || "", date });
+  }
+  return { countries, matched, latest };
+}
+
+async function callApi(svcKey, path, extra = "") {
+  const url = `${BASE}/${path}?serviceKey=${svcKey}&numOfRows=400&pageNo=1&returnType=JSON${extra}`;
+  const r = await fetch(url, { headers: { "User-Agent": "tripnote-mofa-advisories" } });
+  const text = await r.text();
+  if (!r.ok) throw new Error(`HTTP ${r.status} · ${text.slice(0, 160)}`);
+  const parsed = parseBody(text);
+  if (!okCode(parsed.resultCode)) throw new Error(`API 결과코드 ${parsed.resultCode} (${parsed.resultMsg || "메시지 없음"})`);
+  return parsed;
+}
+
+async function main() {
+  const KEY = (process.env.MOFA_API_KEY || "").trim();
+  if (!KEY) {
+    console.log("인증키(Secrets)가 없어 건너뛰어요. GitHub Secrets에 MOFA_API_KEY(공공데이터포털 '일반 인증키 Decoding')를 넣어 주세요.");
+    process.exit(0);
+  }
+  // data.go.kr 키는 보통 Decoding 값을 넣고 URL 인코딩해서 보내요. 이미 인코딩된(%가 든) 값이면 그대로 써요(이중 인코딩 방지).
+  const svcKey = /%[0-9A-Fa-f]{2}/.test(KEY) ? KEY : encodeURIComponent(KEY);
+
+  // 1) 국가·지역별 현재 여행경보
+  let alarm;
+  try { alarm = await callApi(svcKey, "TravelAlarmService2/getTravelAlarmList2"); }
+  catch (e) { console.error("경보 목록 조회 실패:", e.message); process.exit(1); }
+  if (!alarm.items.length) { console.error("경보 목록이 비어 있어요(키 승인 대기/파라미터 문제일 수 있어요)."); process.exit(1); }
+
+  // 처음 확인용: 첫 항목 키/값 로그 (필드명이 예상과 다르면 여기서 보고 pick() 후보에 추가)
+  console.log("샘플 항목 키:", Object.keys(alarm.items[0]).join(", "));
+  console.log("샘플 항목:", JSON.stringify(alarm.items[0]).slice(0, 300));
+
+  const { countries, matched, latest } = normalizeAlarms(alarm.items);
+  if (!matched) { console.error("필드 매칭 실패: ISO/경보단계를 못 읽었어요. 위 '샘플 항목 키'로 pick() 후보를 맞춰 주세요."); process.exit(1); }
+
+  // 2) 여행경보 조정 이력(있으면)
+  let adjustments = [];
+  try {
+    const adj = await callApi(svcKey, "TravelAlarmService2/getTravelAlarmAdjustList2");
+    adjustments = adj.items.slice(0, 40).map((it) => ({
+      date: pick(it, "written_dt", "writtendt", "wrtDt", "regDt", "adjust_dt").slice(0, 10),
+      country: pick(it, "country_nm", "countrynm", "ctryNm"),
+      iso: pick(it, "country_iso_alp2", "countryisoalp2").toUpperCase(),
+      title: pick(it, "title", "subject", "remark", "region_ty"),
+      after: pick(it, "after_alarm_lvl", "afteralarmlvl", "alarm_lvl"),
+    })).filter((x) => x.date || x.country);
+    adjustments.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  } catch (e) { console.warn("조정 이력 조회는 건너뛰어요:", e.message); }
+
+  const next = {
+    source: "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
+    sourceUrl: "https://www.0404.go.kr/",
+    updated: latest || kstDay(),
+    countsBy: { countries: Object.keys(countries).length, rows: matched, adjustments: adjustments.length },
+    countries, adjustments,
+  };
+
+  let old = null;
+  try { old = JSON.parse(fs.readFileSync(OUT, "utf8")); } catch { /* 처음 */ }
+  const same = old && JSON.stringify({ ...old, fetchedAt: 0 }) === JSON.stringify({ ...next, fetchedAt: 0 });
+  if (same) { console.log(`변경 없음 (${next.updated}, ${next.countsBy.countries}개국)`); process.exit(0); }
+  fs.writeFileSync(OUT, JSON.stringify({ ...next, fetchedAt: new Date().toISOString() }, null, 1) + "\n");
+  console.log(`저장: ${next.countsBy.countries}개국 · 행 ${matched} · 조정 ${adjustments.length} · 최신 ${next.updated}`);
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) main();

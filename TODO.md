@@ -7,14 +7,14 @@
 - [x] `auth.js` 프로필 사진 주소 https만 허용 + escape (방어적 조치)
 - [x] **(콘솔) App Check를 Firestore에 "강제(Enforce) · 인증된 요청만 허용"으로 전환 (2026-12-16)** — 외부 확인: App Check 토큰 없는 공개 시세 읽기가 403으로 차단됨(적용 전엔 통과) → 봇 긁기·UID 수집 차단 확인
 - [x] (콘솔) Authentication → 이메일 열거 보호 켜짐 확인 (2026-12-16, 이미 켜져 있음)
-- [x] (콘솔) 비밀번호 최소 길이 6 → 8자 (2026-12-16, 정책 "요구" 모드 + 최소 8자). 코드: 가입 시 8자 미만을 15개 언어로 친절히 안내(사전 검사 + Firebase 정책 오류 매핑), 자리표시·오류문구 6→8 수정, 브라우저 테스트 통과 이상
+- [x] (콘솔) 비밀번호 최소 길이 6 → 8자 (2026-12-16, 정책 "요구" 모드 + 최소 8자). 코드: 가입 시 8자 미만을 15개 언어로 친절히 안내(사전 검사 + Firebase 정책 오류 매핑), 자리표시·오류문구 6→8 수정, 브라우저 테스트 통과
 - [ ] (콘솔) Google Cloud에서 API 키에 HTTP 리퍼러 제한(우리 도메인만)
 - [ ] (선택) 완전 익명화: 공유 시세 문서 ID에서 uid 제거 설계 (조작 방지·본인 삭제 대안 필요)
 
 ## 은행 환율 연동
 - [x] 한국수출입은행 환율 API 연결 구조 (GitHub Actions 평일 11~18시 매시간 → `rates-bank.json` → 사이트)
-- [ ] **수출입은행 인증키 발급 → GitHub 저장소 Settings → Secrets and variables → Actions → `KEXIM_KEY` 저장**
-- [ ] 키 저장 후 Actions 탭 → "은행 환율 갱신" → Run workflow 로 첫 실행 확인 (해외 서버 차단 여부 확인)
+- [x] 수출입은행 인증키 발급 → GitHub Secrets `KEXIM_KEY` 저장 (완료 — 봇이 매일 "Update bank exchange rates" 커밋 중, 2026-12-16 갱신 확인)
+- [x] 키 저장 후 첫 실행·해외 서버 접근 확인 (완료, 정상 가동)
 
 ## 로그인 서비스 연결
 - [x] Firebase 프로젝트 생성 → `firebase-config.js`에 설정값 입력
@@ -36,7 +36,10 @@
 - [x] 매일 자동 확인: 예약 작업 "TripNote 여행경보 매일 확인 (이 대화)" (매일 한국 시간 05:47, 저장소가 연결된 작업 대화에서 실행) → 바뀐 경보 반영, 확인 날짜 갱신, main에 자동 커밋
   - 2026-11-24: 처음 만든 예약 작업은 저장소가 연결되지 않은 새 세션에서 돌아 push가 403으로 거절돼서, 작업 대화에서 실행되게 다시 만들었어요
   - 2026-11-24: 저장소를 저장한 새 환경("tripnote")에서 도는 예약 작업도 시험해 봤지만 똑같이 403 → 지움. 새 세션 예약 작업은 현재 저장소에 push할 수 없음
-- [ ] (추천) 외교부 공식 여행경보 API(공공데이터포털: 국가·지역별 여행경보 15076237, 특별여행주의보 15076244, 여행경보 조정 15076243) + GitHub Actions로 매일 자동 갱신 — 은행 환율처럼 GitHub가 직접 올려서 push 문제 없음. data.go.kr 인증키를 Secrets `MOFA_API_KEY`로 저장 필요
+- [~] 외교부 공식 여행경보 API + GitHub Actions 자동 갱신 (은행 환율처럼 GitHub가 직접 커밋)
+  - [x] **1단계(2026-12-17):** 봇 `scripts/fetch-mofa-advisories.mjs` + 워크플로 `.github/workflows/mofa-advisories.yml` 작성. `getTravelAlarmList2`(전 국가 현재 단계)+조정이력을 받아 정규화 `advisories-mofa.json` 생성. 파서/정규화 자체 테스트 28/28 통과(JSON·XML·필드 유연 매칭)
+  - [ ] **회원님 할 일:** 공공데이터포털(data.go.kr)에서 "외교부_국가·지역별 여행경보" 활용신청 → '일반 인증키(Decoding)'를 GitHub 저장소 Settings → Secrets → Actions `MOFA_API_KEY`로 저장 → Actions 탭 "외교부 여행경보 갱신" Run workflow
+  - [ ] **2단계(키 저장 후):** Actions 로그의 '샘플 항목 키'로 실제 필드명 확정 → 필요시 pick() 보정 → 사이트가 `advisories-mofa.json`의 공식 단계를 ISO 코드로 읽어 `safety.js`와 합쳐 표시
 - [ ] (선택) 공공데이터포털 "외교부_국가·지역별 여행경보" API 키로 사이트에서 직접 실시간 조회
 - [ ] (선택) 나라별 치안 팁(소매치기·사기 유형 등) 추가
 
@@ -62,8 +65,8 @@
 
 ## 스팸 방지 (App Check) 마무리
 - [x] Fraud Defense(reCAPTCHA Enterprise) 사이트 키 등록, 사이트 코드에 연결 (2026-11-22)
-- [ ] 며칠 사용 후 Firebase 콘솔 App Check → API → Cloud Firestore에서 "확인된 요청" 비율 확인
-- [ ] 거의 100%면 **Cloud Firestore만** 적용(Enforce). Authentication은 적용하지 않기
+- [x] 며칠 사용 후 Firebase 콘솔 App Check → API → Cloud Firestore에서 "확인된 요청" 비율 확인 (2026-12-16 적용 전 확인)
+- [x] 거의 100%면 **Cloud Firestore만** 적용(Enforce). Authentication은 적용하지 않기 (2026-12-16 완료, 위 보안 점검 참고)
 - [x] 로그인한 사람만 문의 가능 (사이트 + Firestore 규칙)
 - [x] 함정 칸·3초 규칙으로 봇 차단
 - [ ] 그래도 스팸이 오면: 같은 계정 1분에 1건 제한(규칙)
