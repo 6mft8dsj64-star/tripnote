@@ -12,7 +12,8 @@ import fs from "node:fs";
 import { fileURLToPath } from "node:url";
 
 export const OUT = "advisories-mofa.json";
-const BASE = "https://apis.data.go.kr/1262000";
+// data.go.kr은 Node에서 https 인증서 체인 문제로 연결이 실패할 때가 있어서 http도 차례로 시도해요.
+const BASES = ["https://apis.data.go.kr/1262000", "http://apis.data.go.kr/1262000"];
 const kstDay = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 
 export const normKey = (k) => String(k).toLowerCase().replace(/[_\s]/g, "");
@@ -82,14 +83,29 @@ export function normalizeAlarms(items) {
   return { countries, matched, latest };
 }
 
+const causeOf = (e) => { const c = e?.cause; return c ? ` [cause: ${c.code || c.message || c}]` : ""; };
+
 async function callApi(svcKey, path, extra = "") {
-  const url = `${BASE}/${path}?serviceKey=${svcKey}&numOfRows=400&pageNo=1&returnType=JSON${extra}`;
-  const r = await fetch(url, { headers: { "User-Agent": "tripnote-mofa-advisories" } });
-  const text = await r.text();
-  if (!r.ok) throw new Error(`HTTP ${r.status} · ${text.slice(0, 160)}`);
-  const parsed = parseBody(text);
-  if (!okCode(parsed.resultCode)) throw new Error(`API 결과코드 ${parsed.resultCode} (${parsed.resultMsg || "메시지 없음"})`);
-  return parsed;
+  let lastErr;
+  for (const base of BASES) {
+    const scheme = base.startsWith("https") ? "https" : "http";
+    const url = `${base}/${path}?serviceKey=${svcKey}&numOfRows=400&pageNo=1&returnType=JSON${extra}`;
+    try {
+      const r = await fetch(url, { headers: { "User-Agent": "tripnote-mofa-advisories", Accept: "application/json" } });
+      const text = await r.text();
+      if (!r.ok) throw new Error(`HTTP ${r.status} · ${text.slice(0, 160)}`);
+      const parsed = parseBody(text);
+      if (!okCode(parsed.resultCode)) throw new Error(`API 결과코드 ${parsed.resultCode} (${parsed.resultMsg || "메시지 없음"})`);
+      if (scheme === "http") console.warn("※ http로 연결됐어요(https 인증서 문제로 보임).");
+      return parsed;
+    } catch (e) {
+      lastErr = e;
+      console.warn(`요청 실패(${scheme}): ${e.message}${causeOf(e)}`);
+      // 서버가 응답은 준 경우(HTTP 오류·결과코드)는 스킴을 바꿔도 같으니 재시도 안 해요
+      if (/^HTTP |^API 결과코드/.test(e.message)) break;
+    }
+  }
+  throw lastErr;
 }
 
 async function main() {
@@ -104,7 +120,7 @@ async function main() {
   // 1) 국가·지역별 현재 여행경보
   let alarm;
   try { alarm = await callApi(svcKey, "TravelAlarmService2/getTravelAlarmList2"); }
-  catch (e) { console.error("경보 목록 조회 실패:", e.message); process.exit(1); }
+  catch (e) { console.error("경보 목록 조회 실패:", e.message + causeOf(e)); process.exit(1); }
   if (!alarm.items.length) { console.error("경보 목록이 비어 있어요(키 승인 대기/파라미터 문제일 수 있어요)."); process.exit(1); }
 
   // 처음 확인용: 첫 항목 키/값 로그 (필드명이 예상과 다르면 여기서 보고 pick() 후보에 추가)
