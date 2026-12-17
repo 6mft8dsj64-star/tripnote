@@ -334,10 +334,12 @@
   // 외교부 공식 데이터(advisories-mofa.json) — GitHub Actions가 매일 data.go.kr에서 받아 올려요.
   // 파일이 아직 없으면(인증키 미설정) OFFICIAL이 비어 있어 화면은 기존 그대로예요.
   const OFFICIAL = {}; // ISO2 -> { max, special, updated, regions }
+  let OFFICIAL_DATE = ""; // 파일 전체 자동 갱신일(국가별 기준일이 없을 때 받침값)
   async function loadOfficial() {
     try {
       const j = await fetchJSON(`advisories-mofa.json?t=${Date.now()}`, 5000);
       if (j && j.countries && typeof j.countries === "object") Object.assign(OFFICIAL, j.countries);
+      if (j && typeof j.updated === "string") OFFICIAL_DATE = j.updated;
     } catch { /* 파일 없음 → 무시 */ }
   }
   const officialOf = (d) => (d.countryId === "kr" ? null : OFFICIAL[countryCode(d.countryId)] || null);
@@ -364,7 +366,8 @@
     let official = "";
     if (off && Number.isFinite(off.max)) {
       const okey = off.special && off.max < 3 ? "l25" : lvKey(off.max);
-      const od = off.updated ? new Intl.DateTimeFormat(LOC(), { year: "numeric", month: "short", day: "numeric" }).format(parse(off.updated)) : "-";
+      const odRaw = off.updated || OFFICIAL_DATE;
+      const od = odRaw ? new Intl.DateTimeFormat(LOC(), { year: "numeric", month: "short", day: "numeric" }).format(parse(odRaw)) : "-";
       official = t("safe.official", { l: t(`safe.${okey}`), d: esc(od) });
     }
     return `<div class="safe ${lvCls(sf.main)}">
