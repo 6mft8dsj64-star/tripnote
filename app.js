@@ -378,14 +378,16 @@
     const sf = safetyOf(d);
     if (!sf) return `<div class="safe l0"><b>${t("safe.title")}</b> · ${t("safe.domestic")}</div>`;
     const lang = I18N.lang;
-    // 더 높은 단계 지역이 있으면 "높은 단계 지역", 나라 전체 경보면 "참고"로 설명해요 (지역 설명은 한국어·영어만)
+    const off = officialOf(d);
+    // 더 높은 단계 지역이 있으면 "높은 단계 지역", 나라 전체 경보면 "참고"로 설명해요.
+    // 한국어는 외교부 공식 지역 설명(noteKo)을 우선 → 없으면 손으로 쓴 설명(parts) → 그 다음 일반 문구.
     const higher = sf.max != null && sf.max > (sf.main ?? -1);
     let parts = "";
-    if (sf.parts && (lang === "ko" || lang === "en")) parts = t(higher ? "safe.parts" : "safe.note", { p: esc(sf.parts[lang === "ko" ? 0 : 1]) });
+    if (lang === "ko" && off && off.noteKo) parts = t(higher ? "safe.parts" : "safe.note", { p: esc(off.noteKo) });
+    else if (sf.parts && (lang === "ko" || lang === "en")) parts = t(higher ? "safe.parts" : "safe.note", { p: esc(sf.parts[lang === "ko" ? 0 : 1]) });
     else if (higher && sf.max >= 1) parts = t("safe.partsGen", { l: t(`safe.${lvKey(sf.max)}`) });
     const date = new Intl.DateTimeFormat(LOC(), { year: "numeric", month: "short", day: "numeric" }).format(parse(SAFETY_CHECKED));
     // 외교부 공식 데이터가 있으면 "공식 최고 단계 · 기준일"을 한 줄 덧붙여요 (사람이 쓴 설명·카드 배지는 그대로 둠)
-    const off = officialOf(d);
     let official = "";
     if (off && Number.isFinite(off.max)) {
       const okey = off.special && off.max < 3 ? "l25" : lvKey(off.max);

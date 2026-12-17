@@ -235,27 +235,47 @@ async function main() {
   ].filter(Boolean);
   if (skipped.length) console.log(`건너뜀: ${skipped.join(", ")} · 현재 경보 단계는 정상 수집됐어요.`);
 
-  // 국가별 '기준일'을 채워요(히스토리 > 특별경보 작성일 > 여행금지 작성일 순) → 사이트가 off.updated 로 실제 날짜 표시.
+  // 여행금지 API는 ISO 알파-3(PSE·LBY·SYR)로 와요. 우리 국가키는 알파-2 → 국가명으로 알파-2를 찾아 매칭해요.
+  const nk = (s) => String(s || "").toLowerCase().replace(/[\s·.\-()]/g, "");
+  const byName = {};
+  for (const [iso2, c] of Object.entries(countries)) {
+    if (c.kr) byName[nk(c.kr)] = iso2;
+    if (c.en) byName[nk(c.en)] = iso2;
+  }
+  const resolveIso = (row) => {
+    if (row.iso && countries[row.iso]) return row.iso; // 이미 알파-2
+    return (row.country && byName[nk(row.country)]) || (row.en && byName[nk(row.en)]) || "";
+  };
+
+  // 국가별 '기준일'을 채워요(히스토리 > 특별경보 작성일 > 여행금지 지정일 순) → 사이트가 off.updated 로 실제 날짜 표시.
   let latestAdj = "";
   const setDate = (iso, date) => {
     if (!iso || !date || !countries[iso]) return;
     if (date > latestAdj) latestAdj = date;
     if (date > (countries[iso].updated || "")) countries[iso].updated = date;
   };
-  for (const a of adjustments) setDate(a.iso, a.date);
-  for (const s of spec.items) setDate(s.iso, s.date);
-  for (const b of ban.items) setDate(b.iso, b.date);
+  for (const a of adjustments) setDate(resolveIso(a), a.date); // 히스토리(공공기관용) 날짜가 있으면
+  for (const s of spec.items) setDate(resolveIso(s), s.date);  // 특별경보 작성일이 있으면
+  // ※ 여행금지 지정일(2011 등)은 '기준일'로 덮지 않아요(옛 날짜 오해 방지) → 설명 안에만 넣어요.
+
   // 특별경보의 공식 지역 설명(출국권고·여행금지)을 국가에 붙여요(한국어 원문). 사이트가 한국어에서 보여줘요.
+  const specKept = [];
   for (const s of spec.items) {
-    if (!s.iso || !countries[s.iso]) continue;
+    const iso = resolveIso(s);
     const seg = [];
     if (s.forb && s.forb.trim()) seg.push(`여행금지: ${s.forb.trim()}`);
     if (s.evac && s.evac.trim()) seg.push(`출국권고: ${s.evac.trim()}`);
-    if (seg.length) countries[s.iso].noteKo = seg.join(" · ");
+    if (!seg.length) continue;
+    if (iso) countries[iso].noteKo = seg.join(" · ");
+    specKept.push({ iso: iso || s.iso, country: s.country, evac: s.evac, forb: s.forb, date: s.date });
   }
   for (const b of ban.items) {
-    if (!b.iso || !countries[b.iso] || !b.note || !b.note.trim()) continue;
-    if (!countries[b.iso].noteKo) countries[b.iso].noteKo = `여행금지: ${b.note.trim()}`;
+    const iso = resolveIso(b);
+    if (!iso || !b.note || !b.note.trim()) continue;
+    const whole = /전\s*지역|전역/.test(b.note) || !/일부/.test(String(b.partial));
+    const txt = b.date ? `여행금지(${b.date} 지정): ${b.note.trim()}` : `여행금지: ${b.note.trim()}`;
+    countries[iso].noteKo = countries[iso].noteKo ? `${txt} · ${countries[iso].noteKo}` : txt;
+    if (whole) countries[iso].banAll = true; // 전 지역 여행금지
   }
 
   const next = {
@@ -264,9 +284,9 @@ async function main() {
     updated: latest || latestAdj || kstDay(),
     countsBy: {
       countries: Object.keys(countries).length, rows: matched,
-      adjustments: adjustments.length, special: spec.items.length, bans: ban.items.length,
+      adjustments: adjustments.length, special: specKept.length, bans: ban.items.length,
     },
-    countries, adjustments, special: spec.items, bans: ban.items,
+    countries, adjustments, special: specKept, bans: ban.items,
   };
 
   let old = null;
