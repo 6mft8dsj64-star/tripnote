@@ -287,6 +287,7 @@ I18N.add("es", {
   "safe.dUnknown": "Aún no confirmamos el nivel actual de este país. Consulta el enlace del ministerio.",
   "safe.parts": "Zonas de nivel más alto: {p}",
   "safe.partsGen": "Algunas zonas están en {l}. Consulta las zonas exactas en el ministerio.",
+  "safe.official": "Oficial del MOFA (auto): máx. {l} · a fecha {d}",
   "safe.src": "Según el Ministerio de Exteriores de Corea (0404.go.kr) · revisado el {d} · las alertas cambian a menudo, revísalas antes de salir.",
   "safe.link": "Ver detalles en el ministerio",
   "safe.domestic": "Viaje nacional: no aplica alerta de viaje.",

@@ -287,6 +287,7 @@ I18N.add("vi", {
   "safe.dUnknown": "Chưa xác nhận được cấp độ mới nhất của nước này. Hãy kiểm tra qua liên kết của Bộ Ngoại giao bên dưới.",
   "safe.parts": "Khu vực cấp độ cao: {p}",
   "safe.partsGen": "Một số khu vực ở {l}. Hãy xem khu vực cụ thể trên trang của Bộ Ngoại giao.",
+  "safe.official": "Chính thức từ Bộ Ngoại giao Hàn Quốc (tự động): cao nhất {l} · tính đến {d}",
   "safe.src": "Theo Bộ Ngoại giao Hàn Quốc (0404.go.kr) · kiểm tra ngày {d} · cảnh báo thay đổi thường xuyên, hãy kiểm tra lại trước khi đi.",
   "safe.link": "Xem chi tiết tại Bộ Ngoại giao",
   "safe.domestic": "Du lịch trong nước nên không áp dụng cảnh báo.",

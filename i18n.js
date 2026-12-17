@@ -241,6 +241,7 @@
       "safe.parts": "높은 단계 지역: {p}",
       "safe.note": "참고: {p}",
       "safe.partsGen": "일부 지역은 {l}이에요. 자세한 지역은 외교부에서 확인해 주세요.",
+      "safe.official": "외교부 공식(자동 갱신): 최고 {l} · 기준일 {d}",
       "safe.src": "외교부 해외안전여행 기준 · {d} 확인 · 경보는 수시로 바뀌니 출발 전에 꼭 다시 확인하세요.",
       "safe.link": "외교부에서 자세히 보기",
       "safe.domestic": "국내 여행이라 여행경보 대상이 아니에요.",
@@ -561,6 +562,7 @@
       "safe.parts": "Higher-level areas: {p}",
       "safe.note": "Note: {p}",
       "safe.partsGen": "Some areas are at {l}. Check the ministry site for the exact areas.",
+      "safe.official": "MOFA official (auto-updated): highest {l} · as of {d}",
       "safe.src": "Based on Korea's Ministry of Foreign Affairs (0404.go.kr) · checked {d} · advisories change often, so check again before you go.",
       "safe.link": "See details on the ministry site",
       "safe.domestic": "Domestic trip, so no travel advisory applies.",
@@ -667,7 +669,7 @@
     { code: "id", name: "Bahasa Indonesia", locale: "id-ID" }, { code: "tr", name: "Türkçe", locale: "tr-TR" },
     { code: "ar", name: "العربية", locale: "ar" },
   ];
-  const VERSION = "20261216a";
+  const VERSION = "20261217a";
   const isLang = (c) => LANGS.some((l) => l.code === c);
 
   // ---------- 설정 ----------

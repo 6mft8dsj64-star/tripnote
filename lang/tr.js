@@ -287,6 +287,7 @@ I18N.add("tr", {
   "safe.dUnknown": "Bu ülkenin güncel seviyesini henüz doğrulayamadık. Aşağıdaki bakanlık bağlantısından kontrol et.",
   "safe.parts": "Yüksek seviyeli bölgeler: {p}",
   "safe.partsGen": "Bazı bölgeler {l} seviyesinde. Bölgelerin tam listesi için bakanlığa bak.",
+  "safe.official": "Kore Dışişleri resmi (otomatik): en yüksek {l} · {d} itibarıyla",
   "safe.src": "Kore Dışişleri Bakanlığı'na (0404.go.kr) göre · {d} tarihinde kontrol edildi · uyarılar sık değişir, yola çıkmadan önce tekrar kontrol et.",
   "safe.link": "Ayrıntılar bakanlık sitesinde",
   "safe.domestic": "Yurt içi seyahat, seyahat uyarısı uygulanmaz.",

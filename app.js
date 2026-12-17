@@ -331,6 +331,16 @@
   const lvKey = (l) => ({ 0: "l0", 1: "l1", 2: "l2", 2.5: "l25", 3: "l3", 4: "l4" }[l] || "unknown");
   const lvCls = (l) => (l == null ? "unk" : l >= 4 ? "l4" : l >= 3 ? "l3" : l >= 2.5 ? "l25" : l >= 2 ? "l2" : l >= 1 ? "l1" : "l0");
   const safeUrl = (sf) => (sf?.id ? `https://www.0404.go.kr/ntnSafetyInfo/${sf.id}/detail` : "https://www.0404.go.kr/ntnSafetyInfo/list");
+  // 외교부 공식 데이터(advisories-mofa.json) — GitHub Actions가 매일 data.go.kr에서 받아 올려요.
+  // 파일이 아직 없으면(인증키 미설정) OFFICIAL이 비어 있어 화면은 기존 그대로예요.
+  const OFFICIAL = {}; // ISO2 -> { max, special, updated, regions }
+  async function loadOfficial() {
+    try {
+      const j = await fetchJSON(`advisories-mofa.json?t=${Date.now()}`, 5000);
+      if (j && j.countries && typeof j.countries === "object") Object.assign(OFFICIAL, j.countries);
+    } catch { /* 파일 없음 → 무시 */ }
+  }
+  const officialOf = (d) => (d.countryId === "kr" ? null : OFFICIAL[countryCode(d.countryId)] || null);
   // 카드에 붙이는 경고 (주요 도시가 특별여행주의보 이상이거나, 나라 안에 3단계 이상 지역이 있으면)
   function safeBadge(d, forCountry) {
     const sf = safetyOf(d);
@@ -349,10 +359,19 @@
     if (sf.parts && (lang === "ko" || lang === "en")) parts = t(higher ? "safe.parts" : "safe.note", { p: esc(sf.parts[lang === "ko" ? 0 : 1]) });
     else if (higher && sf.max >= 1) parts = t("safe.partsGen", { l: t(`safe.${lvKey(sf.max)}`) });
     const date = new Intl.DateTimeFormat(LOC(), { year: "numeric", month: "short", day: "numeric" }).format(parse(SAFETY_CHECKED));
+    // 외교부 공식 데이터가 있으면 "공식 최고 단계 · 기준일"을 한 줄 덧붙여요 (사람이 쓴 설명·카드 배지는 그대로 둠)
+    const off = officialOf(d);
+    let official = "";
+    if (off && Number.isFinite(off.max)) {
+      const okey = off.special && off.max < 3 ? "l25" : lvKey(off.max);
+      const od = off.updated ? new Intl.DateTimeFormat(LOC(), { year: "numeric", month: "short", day: "numeric" }).format(parse(off.updated)) : "-";
+      official = t("safe.official", { l: t(`safe.${okey}`), d: esc(od) });
+    }
     return `<div class="safe ${lvCls(sf.main)}">
       <div><b>${t("safe.title")}</b> · <span class="safe-lv">${t(`safe.${sf.main == null ? "unknown" : lvKey(sf.main)}`)}</span></div>
       <div class="safe-d">${t(`safe.d${sf.main == null ? "Unknown" : lvKey(sf.main).slice(1)}`)}</div>
       ${parts ? `<div class="safe-d">${parts}</div>` : ""}
+      ${official ? `<div class="safe-d off">${official}</div>` : ""}
       <div class="safe-src">${t("safe.src", { d: esc(date) })} <a href="${safeUrl(sf)}" target="_blank" rel="noopener">${t("safe.link")}</a></div>
     </div>`;
   }
@@ -1156,6 +1175,8 @@
   bind();
   I18N.ready.then(() => {
     renderAll();
+    // 외교부 공식 여행경보(GitHub Actions가 매일 갱신). 파일이 있으면 받아서 다시 그려요.
+    loadOfficial().then(() => renderAll());
     // 환율은 사이트를 열 때 한 번만 받아요 (은행 기준 환율은 GitHub Actions가 평일 매시간 갱신)
     loadRates().then(() => { renderAll(); if (Rates.live) toast(t("toast.rates")); });
   });

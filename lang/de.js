@@ -287,6 +287,7 @@ I18N.add("de", {
   "safe.dUnknown": "Die aktuelle Stufe für dieses Land konnten wir noch nicht bestätigen. Bitte prüfe den Link des Ministeriums.",
   "safe.parts": "Gebiete mit höherer Stufe: {p}",
   "safe.partsGen": "Einige Gebiete haben {l}. Die genauen Gebiete findest du beim Ministerium.",
+  "safe.official": "MOFA offiziell (auto): max. {l} · Stand {d}",
   "safe.src": "Laut koreanischem Außenministerium (0404.go.kr) · geprüft am {d} · Warnungen ändern sich oft, vor der Abreise erneut prüfen.",
   "safe.link": "Details beim Ministerium",
   "safe.domestic": "Inlandsreise – keine Reisewarnung.",

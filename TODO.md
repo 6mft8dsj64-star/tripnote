@@ -39,7 +39,8 @@
 - [~] 외교부 공식 여행경보 API + GitHub Actions 자동 갱신 (은행 환율처럼 GitHub가 직접 커밋)
   - [x] **1단계(2026-12-17):** 봇 `scripts/fetch-mofa-advisories.mjs` + 워크플로 `.github/workflows/mofa-advisories.yml` 작성. `getTravelAlarmList2`(전 국가 현재 단계)+조정이력을 받아 정규화 `advisories-mofa.json` 생성. 파서/정규화 자체 테스트 28/28 통과(JSON·XML·필드 유연 매칭)
   - [ ] **회원님 할 일:** 공공데이터포털(data.go.kr)에서 "외교부_국가·지역별 여행경보" 활용신청 → '일반 인증키(Decoding)'를 GitHub 저장소 Settings → Secrets → Actions `MOFA_API_KEY`로 저장 → Actions 탭 "외교부 여행경보 갱신" Run workflow
-  - [ ] **2단계(키 저장 후):** Actions 로그의 '샘플 항목 키'로 실제 필드명 확정 → 필요시 pick() 보정 → 사이트가 `advisories-mofa.json`의 공식 단계를 ISO 코드로 읽어 `safety.js`와 합쳐 표시
+  - [x] **2단계 사이트 표시(2026-12-17):** app.js가 `advisories-mofa.json`을 ISO 코드로 읽어 상세 블록에 "외교부 공식(자동 갱신): 최고 N단계 · 기준일" 한 줄 추가(15개 언어). 파일 없으면 기존 그대로(무동작), 카드 배지는 사람이 검증한 `safety.js` 그대로 유지. 브라우저 테스트 7/7 통과(파일 유무·한·영)
+  - [ ] **3단계(키 저장·첫 실행 후):** Actions 로그의 '샘플 항목 키'로 실제 필드명 확정 → 필요시 pick() 후보 보정 → 공식 단계로 카드 배지·main 단계까지 확장할지 검토
 - [ ] (선택) 공공데이터포털 "외교부_국가·지역별 여행경보" API 키로 사이트에서 직접 실시간 조회
 - [ ] (선택) 나라별 치안 팁(소매치기·사기 유형 등) 추가
 

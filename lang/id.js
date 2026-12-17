@@ -287,6 +287,7 @@ I18N.add("id", {
   "safe.dUnknown": "Level terbaru negara ini belum bisa kami pastikan. Cek tautan kementerian di bawah.",
   "safe.parts": "Wilayah dengan level lebih tinggi: {p}",
   "safe.partsGen": "Beberapa wilayah berada di {l}. Cek wilayah persisnya di situs kementerian.",
+  "safe.official": "Resmi Kemenlu Korea (otomatis): tertinggi {l} · per {d}",
   "safe.src": "Berdasarkan Kementerian Luar Negeri Korea (0404.go.kr) · dicek {d} · peringatan sering berubah, cek lagi sebelum berangkat.",
   "safe.link": "Lihat detail di situs kementerian",
   "safe.domestic": "Perjalanan domestik, jadi tidak ada peringatan perjalanan.",
