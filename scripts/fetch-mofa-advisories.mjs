@@ -55,7 +55,8 @@ export function parseBody(text) {
   throw new Error(`알 수 없는 응답 형식: ${t.slice(0, 120)}`);
 }
 
-export const okCode = (c) => c === undefined || c === null || /^(00|0000|NORMAL)/i.test(String(c));
+// data.go.kr 정상코드: "0" · "00" · "0000" (모두 0) 또는 "NORMAL". 그 외("3","30" 등)는 오류.
+export const okCode = (c) => c === undefined || c === null || /^0+$/.test(String(c).trim()) || /^NORMAL/i.test(String(c).trim());
 
 // 경보 목록 원본 항목 배열 → 정규화 { countries, matched, latest }
 export function normalizeAlarms(items) {
