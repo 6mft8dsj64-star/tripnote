@@ -90,28 +90,37 @@ export function normalizeAlarms(items) {
 const causeOf = (e) => { const c = e?.cause; return c ? ` [cause: ${c.code || c.message || c}]` : ""; };
 
 async function callApi(svcKey, path, extra = "") {
+  const TRIES = 3; // 연결 타임아웃·리셋 등 일시적 실패는 백오프로 재시도
   let lastErr;
-  for (const base of BASES) {
-    const scheme = base.startsWith("https") ? "https" : "http";
-    const url = `${base}/${path}?serviceKey=${svcKey}&numOfRows=400&pageNo=1&returnType=JSON${extra}`;
-    try {
-      const r = await fetch(url, { headers: { "User-Agent": "tripnote-mofa-advisories", Accept: "application/json" } });
-      const text = await r.text();
-      // data.go.kr 게이트웨이 오류(권한 없음·서비스 없음 등)는 HTTP 200으로도 와요 → 본문에서 직접 감지.
-      const gwErr = /<errMsg>([^<]*)<\/errMsg>|"errMsg"\s*:\s*"([^"]*)"/.exec(text);
-      const gwMsg = /<returnAuthMsg>([^<]*)<\/returnAuthMsg>|"returnAuthMsg"\s*:\s*"([^"]*)"/.exec(text);
-      if (gwErr) throw new Error(`API 오류 ${(gwErr[1] || gwErr[2] || "").trim()}${gwMsg ? ` · ${(gwMsg[1] || gwMsg[2] || "").trim()}` : ""}`);
-      if (!r.ok) throw new Error(`HTTP ${r.status} · ${text.slice(0, 160)}`);
-      const parsed = parseBody(text);
-      if (!okCode(parsed.resultCode)) throw new Error(`API 결과코드 ${parsed.resultCode} (${parsed.resultMsg || "메시지 없음"})`);
-      if (scheme === "http") console.warn("※ http로 연결됐어요(https 인증서 문제로 보임).");
-      return parsed;
-    } catch (e) {
-      lastErr = e;
-      console.warn(`요청 실패(${scheme}): ${e.message}${causeOf(e)}`);
-      // 서버가 응답은 준 경우(HTTP 오류·게이트웨이 오류·결과코드)는 스킴을 바꿔도 같으니 재시도 안 해요
-      if (/^HTTP |^API 결과코드|^API 오류/.test(e.message)) break;
+  for (let attempt = 1; attempt <= TRIES; attempt++) {
+    for (const base of BASES) {
+      const scheme = base.startsWith("https") ? "https" : "http";
+      const url = `${base}/${path}?serviceKey=${svcKey}&numOfRows=400&pageNo=1&returnType=JSON${extra}`;
+      try {
+        const ac = new AbortController();
+        const timer = setTimeout(() => ac.abort(), 20000); // 20초 (undici 기본 연결 타임아웃 10초보다 넉넉히)
+        let r, text;
+        try {
+          r = await fetch(url, { headers: { "User-Agent": "tripnote-mofa-advisories", Accept: "application/json" }, signal: ac.signal });
+          text = await r.text();
+        } finally { clearTimeout(timer); }
+        // data.go.kr 게이트웨이 오류(권한 없음·서비스 없음 등)는 HTTP 200으로도 와요 → 본문에서 직접 감지.
+        const gwErr = /<errMsg>([^<]*)<\/errMsg>|"errMsg"\s*:\s*"([^"]*)"/.exec(text);
+        const gwMsg = /<returnAuthMsg>([^<]*)<\/returnAuthMsg>|"returnAuthMsg"\s*:\s*"([^"]*)"/.exec(text);
+        if (gwErr) throw new Error(`API 오류 ${(gwErr[1] || gwErr[2] || "").trim()}${gwMsg ? ` · ${(gwMsg[1] || gwMsg[2] || "").trim()}` : ""}`);
+        if (!r.ok) throw new Error(`HTTP ${r.status} · ${text.slice(0, 160)}`);
+        const parsed = parseBody(text);
+        if (!okCode(parsed.resultCode)) throw new Error(`API 결과코드 ${parsed.resultCode} (${parsed.resultMsg || "메시지 없음"})`);
+        if (scheme === "http") console.warn("※ http로 연결됐어요(https 인증서 문제로 보임).");
+        return parsed;
+      } catch (e) {
+        lastErr = e;
+        console.warn(`요청 실패(${scheme}, 시도 ${attempt}/${TRIES}): ${e.message}${causeOf(e)}`);
+        // 서버가 응답을 준 경우(HTTP·게이트웨이·결과코드 오류)는 재시도해도 같으니 바로 던져요.
+        if (/^HTTP |^API 결과코드|^API 오류/.test(e.message)) throw e;
+      }
     }
+    if (attempt < TRIES) await new Promise((res) => setTimeout(res, attempt * 4000)); // 4초→8초 백오프
   }
   throw lastErr;
 }
