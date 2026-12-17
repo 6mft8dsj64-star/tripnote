@@ -1,0 +1,2383 @@
+{
+ "source": "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
+ "sourceUrl": "https://www.0404.go.kr/",
+ "updated": "2026-12-17",
+ "countsBy": {
+  "countries": 146,
+  "rows": 211,
+  "adjustments": 0
+ },
+ "countries": {
+  "GH": {
+   "kr": "가나",
+   "en": "Ghana",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GA": {
+   "kr": "가봉",
+   "en": "Gabon",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GY": {
+   "kr": "가이아나",
+   "en": "Guyana",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GM": {
+   "kr": "감비아",
+   "en": "Gambia",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GT": {
+   "kr": "과테말라",
+   "en": "Guatemala",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GR": {
+   "kr": "그리스",
+   "en": "Greece",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GN": {
+   "kr": "기니",
+   "en": "Guinea",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GW": {
+   "kr": "기니비사우",
+   "en": "Guinea-Bissau",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "NA": {
+   "kr": "나미비아",
+   "en": "Namibia",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "NR": {
+   "kr": "나오에로",
+   "en": "Nauru",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "NG": {
+   "kr": "나이지리아",
+   "en": "Nigeria",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "SS": {
+   "kr": "남수단",
+   "en": "South Sudan",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "ZA": {
+   "kr": "남아프리카공화국",
+   "en": "South Africa",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "NE": {
+   "kr": "니제르",
+   "en": "Niger",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "NI": {
+   "kr": "니카라과",
+   "en": "Nicaragua",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "DK": {
+   "kr": "덴마크",
+   "en": "Denmark",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "DO": {
+   "kr": "도미니카공화국",
+   "en": "Dominican Republic",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "TL": {
+   "kr": "동티모르",
+   "en": "Timor-Leste",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "LA": {
+   "kr": "라오스",
+   "en": "Laos",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "LR": {
+   "kr": "라이베리아",
+   "en": "Liberia",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "RU": {
+   "kr": "러시아",
+   "en": "Russia",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "LB": {
+   "kr": "레바논",
+   "en": "Lebanon",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "LS": {
+   "kr": "레소토",
+   "en": "Lesotho",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "RO": {
+   "kr": "루마니아",
+   "en": "Romania",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "RW": {
+   "kr": "르완다",
+   "en": "Rwanda",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "LY": {
+   "kr": "리비아",
+   "en": "Libya",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "LT": {
+   "kr": "리투아니아",
+   "en": "Lithuania",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "LI": {
+   "kr": "리히텐슈타인",
+   "en": "Liechtenstein",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "MG": {
+   "kr": "마다가스카르",
+   "en": "Madagascar",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "MH": {
+   "kr": "마셜제도",
+   "en": "Marshall Islands",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "FM": {
+   "kr": "마이크로네시아연방",
+   "en": "Federated States of Micronesia",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "MW": {
+   "kr": "말라위",
+   "en": "Malawi",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "MY": {
+   "kr": "말레이시아",
+   "en": "Malaysia",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "ML": {
+   "kr": "말리",
+   "en": "Mali",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "MX": {
+   "kr": "멕시코",
+   "en": "Mexico",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "MA": {
+   "kr": "모로코",
+   "en": "Morocco",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "MR": {
+   "kr": "모리타니아",
+   "en": "Mauritania",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "MZ": {
+   "kr": "모잠비크",
+   "en": "Mozambique",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "MV": {
+   "kr": "몰디브",
+   "en": "Maldives",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "MT": {
+   "kr": "몰타",
+   "en": "Malta",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "MN": {
+   "kr": "몽골",
+   "en": "Mongolia",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "MM": {
+   "kr": "미얀마",
+   "en": "Myanmar",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "US": {
+   "kr": "미합중국",
+   "en": "United States of America",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "VU": {
+   "kr": "바누아투",
+   "en": "Vanuatu",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "BH": {
+   "kr": "바레인",
+   "en": "Bahrain",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "BD": {
+   "kr": "방글라데시",
+   "en": "Bangladesh",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "BJ": {
+   "kr": "베냉",
+   "en": "Benin",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "VE": {
+   "kr": "베네수엘라볼리바르",
+   "en": "Venezuela",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "VN": {
+   "kr": "베트남",
+   "en": "Vietnam",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "BE": {
+   "kr": "벨기에",
+   "en": "Belgium",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "BY": {
+   "kr": "벨라루스",
+   "en": "Belarus",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "BZ": {
+   "kr": "벨리즈",
+   "en": "Belize",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "BA": {
+   "kr": "보스니아헤르체고비나",
+   "en": "Bosnia-Herzegovina",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "BW": {
+   "kr": "보츠와나",
+   "en": "Botswana",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "BO": {
+   "kr": "볼리비아",
+   "en": "Bolivia",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "BI": {
+   "kr": "부룬디",
+   "en": "Burundi",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "BF": {
+   "kr": "부르키나파소",
+   "en": "Burkina Faso",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "BT": {
+   "kr": "부탄",
+   "en": "Bhutan",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "BR": {
+   "kr": "브라질",
+   "en": "Brazil",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "SA": {
+   "kr": "사우디아라비아",
+   "en": "Saudi Arabia",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "CY": {
+   "kr": "사이프러스",
+   "en": "Cyprus",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "SM": {
+   "kr": "산마리노",
+   "en": "San Marino",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "ST": {
+   "kr": "상투메프린시페",
+   "en": "Sâo Tomé & Principe",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "SN": {
+   "kr": "세네갈",
+   "en": "Senegal",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "SO": {
+   "kr": "소말리아",
+   "en": "Somalia",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "SB": {
+   "kr": "솔로몬제도",
+   "en": "Solomon Islands",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "SD": {
+   "kr": "수단",
+   "en": "Sudan",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "SR": {
+   "kr": "수리남",
+   "en": "Suriname",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "LK": {
+   "kr": "스리랑카",
+   "en": "Sri Lanka",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "CH": {
+   "kr": "스위스",
+   "en": "Swiss",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "ES": {
+   "kr": "스페인",
+   "en": "Spain",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "SI": {
+   "kr": "슬로베니아",
+   "en": "Slovenia",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "SY": {
+   "kr": "시리아",
+   "en": "Syria",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "SL": {
+   "kr": "시에라리온",
+   "en": "Sierra Leone",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "AE": {
+   "kr": "아랍에미리트",
+   "en": "United Arab Emirates : UAE",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "AM": {
+   "kr": "아르메니아",
+   "en": "Armenia",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "AR": {
+   "kr": "아르헨티나",
+   "en": "Argentina",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "IS": {
+   "kr": "아이슬란드",
+   "en": "Iceland",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "HT": {
+   "kr": "아이티",
+   "en": "Haiti",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "AZ": {
+   "kr": "아제르바이잔",
+   "en": "Azerbaijan",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "AF": {
+   "kr": "아프가니스탄",
+   "en": "Afghanistan",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "AL": {
+   "kr": "알바니아",
+   "en": "Albania",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "DZ": {
+   "kr": "알제리",
+   "en": "Algeria",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "AO": {
+   "kr": "앙골라",
+   "en": "Angola",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "ER": {
+   "kr": "에리트레아",
+   "en": "Eritrea",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "SZ": {
+   "kr": "에스와티니",
+   "en": "Eswatini",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "EC": {
+   "kr": "에콰도르",
+   "en": "Ecuador",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "ET": {
+   "kr": "에티오피아",
+   "en": "Ethiopia",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "SV": {
+   "kr": "엘살바도르",
+   "en": "El Salvador",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GB": {
+   "kr": "영국",
+   "en": "United Kingdom",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "YE": {
+   "kr": "예멘",
+   "en": "Yemen",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "OM": {
+   "kr": "오만",
+   "en": "Oman",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "AT": {
+   "kr": "오스트리아",
+   "en": "Austria",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "HN": {
+   "kr": "온두라스",
+   "en": "Honduras",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "JO": {
+   "kr": "요르단",
+   "en": "Jordan",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "UA": {
+   "kr": "우크라이나",
+   "en": "Ukraine",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "IQ": {
+   "kr": "이라크",
+   "en": "Iraq",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "IR": {
+   "kr": "이란",
+   "en": "Iran",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "IL": {
+   "kr": "이스라엘",
+   "en": "Israel",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "EG": {
+   "kr": "이집트",
+   "en": "Egypt",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "IT": {
+   "kr": "이탈리아",
+   "en": "Italia",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "IN": {
+   "kr": "인도",
+   "en": "India",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "ID": {
+   "kr": "인도네시아",
+   "en": "Indonesia",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "JP": {
+   "kr": "일본",
+   "en": "Japan",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "JM": {
+   "kr": "자메이카",
+   "en": "Jamaica",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "ZM": {
+   "kr": "잠비아",
+   "en": "Zambia",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GQ": {
+   "kr": "적도기니",
+   "en": "Equatorial Guinea",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "GE": {
+   "kr": "조지아",
+   "en": "Georgia",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "CN": {
+   "kr": "중국",
+   "en": "China",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "CF": {
+   "kr": "중앙아프리카",
+   "en": "Central African Republic",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "DJ": {
+   "kr": "지부티",
+   "en": "Djibouti",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "ZW": {
+   "kr": "짐바브웨",
+   "en": "Zimbabwe",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "TD": {
+   "kr": "차드",
+   "en": "Chad",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "CL": {
+   "kr": "칠레",
+   "en": "Chile",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "CM": {
+   "kr": "카메룬",
+   "en": "Cameroon",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "QA": {
+   "kr": "카타르",
+   "en": "Qatar",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "KH": {
+   "kr": "캄보디아",
+   "en": "Cambodia",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "KE": {
+   "kr": "케냐",
+   "en": "Kenya",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "KM": {
+   "kr": "코모로",
+   "en": "Comoros",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "XK": {
+   "kr": "코소보",
+   "en": "Kosovo",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "CR": {
+   "kr": "코스타리카",
+   "en": "Costa Rica",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "CI": {
+   "kr": "코트디부아르",
+   "en": "Côte D'Ivoire",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "CO": {
+   "kr": "콜롬비아",
+   "en": "Colombia",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "CG": {
+   "kr": "콩고",
+   "en": "Congo",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "CD": {
+   "kr": "콩고민주공화국",
+   "en": "Democratic Republic of Congo",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "KW": {
+   "kr": "쿠웨이트",
+   "en": "Kuwait",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "KI": {
+   "kr": "키리바시",
+   "en": "Kiribati",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "TJ": {
+   "kr": "타지키스탄",
+   "en": "Tajikistan",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "TZ": {
+   "kr": "탄자니아",
+   "en": "Tanzania",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "TH": {
+   "kr": "태국",
+   "en": "Thailand",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "TG": {
+   "kr": "토고",
+   "en": "Togo",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "TM": {
+   "kr": "투르크메니스탄",
+   "en": "Turkmenistan",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "TN": {
+   "kr": "튀니지",
+   "en": "Tunisia",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "TR": {
+   "kr": "튀르키예공화국",
+   "en": "Republic of Turkiye",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "TT": {
+   "kr": "트리니다드토바고",
+   "en": "Trinidad & Tobago",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "PA": {
+   "kr": "파나마",
+   "en": "Panama",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "PY": {
+   "kr": "파라과이",
+   "en": "Paraguay",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "PK": {
+   "kr": "파키스탄",
+   "en": "Pakistan",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "PG": {
+   "kr": "파푸아뉴기니",
+   "en": "Papua New Guinea : PNG",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "PS": {
+   "kr": "팔레스타인",
+   "en": "Palestine",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "PE": {
+   "kr": "페루",
+   "en": "Peru",
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "PL": {
+   "kr": "폴란드",
+   "en": "Poland",
+   "max": 2,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "FR": {
+   "kr": "프랑스",
+   "en": "France",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "FJ": {
+   "kr": "피지",
+   "en": "Fiji",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
+  "PH": {
+   "kr": "필리핀",
+   "en": "Philippines",
+   "max": 4,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "HK": {
+   "kr": "홍콩",
+   "en": "Hongkong",
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  }
+ },
+ "adjustments": [],
+ "fetchedAt": "2026-12-17T01:23:14.304Z"
+}
