@@ -193,51 +193,69 @@ async function main() {
   });
   const adjustments = hist.items.sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 60);
 
-  // 3) 특별여행주의보(데이터셋 15076244, SptravelWarningServiceV2) → 2.5단계 표시용.
-  const spec = await probeService(svcKey, "특별여행주의보", "15076244", [
+  // 3) 특별여행경보(데이터셋 15076244, SptravelWarningServiceV2)
+  //    → 국가별 '출국권고(3단계)·여행금지(4단계) 지역'의 공식 설명 텍스트 + 작성일(written_dt).
+  const spec = await probeService(svcKey, "특별여행경보", "15076244", [
     "SptravelWarningServiceV2/getSptravelWarningListV2", // data.go.kr 15076244 공식 경로
     "SptravelWarningService/getSptravelWarningList",
   ], (it) => {
     const x = {
       iso: pick(it, "country_iso_alp2", "countryisoalp2", "iso").toUpperCase(),
       country: pick(it, "country_nm", "countrynm", "ctryNm"),
-      region: pick(it, "region_ty", "region", "area", "remark"),
-      from: pick(it, "begin_dt", "bgng_dt", "start_dt", "written_dt").slice(0, 10),
-      to: pick(it, "end_dt", "expi_dt", "finish_dt").slice(0, 10),
+      en: pick(it, "country_eng_nm", "countryengnm"),
+      date: pick(it, "written_dt", "writtendt").slice(0, 10),
+      evacTy: pick(it, "evacuate_region_ty", "evacuateregionty"),
+      evac: pick(it, "evacuate_rcmnd_remark", "evacuatercmndremark"),
+      forbTy: pick(it, "forbidden_region_ty", "forbiddenregionty"),
+      forb: pick(it, "forbidden_rcmnd_remark", "forbiddenrcmndremark"),
     };
     return x.iso || x.country ? x : null;
   });
 
-  // 4) 여행금지제도(데이터셋 15000504, TravelBanService) → 여행금지 지역 상세
+  // 4) 여행금지제도(데이터셋 15000504, TravelBanService) → 여행금지 국가·지역 설명(banNote).
   const ban = await probeService(svcKey, "여행금지", "15000504", [
     "TravelBanService/getTravelBanList",
     "TravelBanService2/getTravelBanList2",
   ], (it) => {
     const x = {
-      iso: pick(it, "country_iso_alp2", "countryisoalp2", "iso").toUpperCase(),
-      country: pick(it, "country_nm", "countrynm", "ctryNm"),
-      region: pick(it, "region_ty", "region", "area", "remark"),
-      from: pick(it, "begin_dt", "bgng_dt", "start_dt", "written_dt").slice(0, 10),
+      iso: pick(it, "isoCode", "country_iso_alp2", "countryisoalp2").toUpperCase(),
+      country: pick(it, "countryName", "country_nm", "countrynm"),
+      en: pick(it, "countryEnName", "country_eng_nm"),
+      note: pick(it, "banNote", "ban_note", "remark"),
+      partial: String(pick(it, "banPartial", "ban_partial")),
+      date: pick(it, "wrtDt", "written_dt", "writtendt").slice(0, 10),
     };
     return x.iso || x.country ? x : null;
   });
 
   const skipped = [
-    hist.status !== "ok" && "변경 이력(15059195)",
-    spec.status !== "ok" && "특별여행주의보(15076244)",
+    hist.status !== "ok" && "변경 이력(15059195·공공기관용)",
+    spec.status !== "ok" && "특별여행경보(15076244)",
     ban.status !== "ok" && "여행금지(15000504)",
   ].filter(Boolean);
-  if (skipped.length) console.log(`건너뜀(활용신청/경로 대기): ${skipped.join(", ")} · 현재 경보 단계는 정상 수집됐어요.`);
+  if (skipped.length) console.log(`건너뜀: ${skipped.join(", ")} · 현재 경보 단계는 정상 수집됐어요.`);
 
-  // 히스토리가 있으면 국가별 '기준일(최근 변경일)'을 채워요 → 사이트가 off.updated 로 실제 날짜를 보여줘요.
+  // 국가별 '기준일'을 채워요(히스토리 > 특별경보 작성일 > 여행금지 작성일 순) → 사이트가 off.updated 로 실제 날짜 표시.
   let latestAdj = "";
-  for (const a of adjustments) {
-    if (a.date && a.date > latestAdj) latestAdj = a.date;
-    if (a.iso && a.date && countries[a.iso] && a.date > (countries[a.iso].updated || "")) countries[a.iso].updated = a.date;
-  }
-  // 특별여행주의보가 있으면 해당 국가에 special 표시(사이트가 2.5단계로 보여줘요).
+  const setDate = (iso, date) => {
+    if (!iso || !date || !countries[iso]) return;
+    if (date > latestAdj) latestAdj = date;
+    if (date > (countries[iso].updated || "")) countries[iso].updated = date;
+  };
+  for (const a of adjustments) setDate(a.iso, a.date);
+  for (const s of spec.items) setDate(s.iso, s.date);
+  for (const b of ban.items) setDate(b.iso, b.date);
+  // 특별경보의 공식 지역 설명(출국권고·여행금지)을 국가에 붙여요(한국어 원문). 사이트가 한국어에서 보여줘요.
   for (const s of spec.items) {
-    if (s.iso && countries[s.iso]) countries[s.iso].special = true;
+    if (!s.iso || !countries[s.iso]) continue;
+    const seg = [];
+    if (s.forb && s.forb.trim()) seg.push(`여행금지: ${s.forb.trim()}`);
+    if (s.evac && s.evac.trim()) seg.push(`출국권고: ${s.evac.trim()}`);
+    if (seg.length) countries[s.iso].noteKo = seg.join(" · ");
+  }
+  for (const b of ban.items) {
+    if (!b.iso || !countries[b.iso] || !b.note || !b.note.trim()) continue;
+    if (!countries[b.iso].noteKo) countries[b.iso].noteKo = `여행금지: ${b.note.trim()}`;
   }
 
   const next = {
