@@ -6,7 +6,7 @@
   "countries": 146,
   "rows": 211,
   "adjustments": 0,
-  "special": 197,
+  "special": 13,
   "bans": 20
  },
  "countries": {
@@ -308,7 +308,8 @@
      "region": "일부",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-01-28 지정): 골든트라이앵글 경제특구"
   },
   "LR": {
    "kr": "라이베리아",
@@ -344,7 +345,7 @@
      "date": ""
     }
    ],
-   "noteKo": "출국권고: 3, 4단계 지정 지역을 제외한 지역"
+   "noteKo": "여행금지(2011-05-31 지정): 우크라이나 접경지역(쿠르스크주 전체 및 로스토프·벨고로드·보로네시·브랸스크 지역 내 우크라이나 국경에서 30km 구간) · 출국권고: 3, 4단계 지정 지역을 제외한 지역"
   },
   "LB": {
    "kr": "레바논",
@@ -364,7 +365,8 @@
      "region": "일부",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-01-28 지정): 남부 이스라엘 접경지역(블루라인으로부터 5km), 남부주, 나바티예주"
   },
   "LS": {
    "kr": "레소토",
@@ -429,7 +431,9 @@
      "region": "전체",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-12-07 지정): 전 지역",
+   "banAll": true
   },
   "LT": {
    "kr": "리투아니아",
@@ -710,7 +714,8 @@
      "region": "일부",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-08-05 지정): 샨주 북부 및 동부, 까야주, 라카인주, 미야와디 지역"
   },
   "US": {
    "kr": "미합중국",
@@ -861,7 +866,7 @@
      "date": ""
     }
    ],
-   "noteKo": "출국권고: 출국권고 지정 지역을 제외한 전지역"
+   "noteKo": "여행금지(2011-02-18 지정): 벨라루스 브레스트·고멜 지역 내 우크라이나 국경에서 30km · 출국권고: 출국권고 지정 지역을 제외한 전지역"
   },
   "BZ": {
    "kr": "벨리즈",
@@ -1088,7 +1093,9 @@
      "region": "전체",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-08-08 지정): 전 지역",
+   "banAll": true
   },
   "SB": {
    "kr": "솔로몬제도",
@@ -1118,7 +1125,9 @@
      "region": "전체",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-08-05 지정): 전 지역",
+   "banAll": true
   },
   "SR": {
    "kr": "수리남",
@@ -1213,7 +1222,9 @@
      "region": "일부",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-08-30 지정): 전 지역",
+   "banAll": true
   },
   "SL": {
    "kr": "시에라리온",
@@ -1268,7 +1279,8 @@
      "region": "일부",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-02-16 지정): 아제르바이잔 접경 10km 구간"
   },
   "AR": {
    "kr": "아르헨티나",
@@ -1313,7 +1325,9 @@
      "region": "전체",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-02-08 지정): 전 지역",
+   "banAll": true
   },
   "AZ": {
    "kr": "아제르바이잔",
@@ -1338,7 +1352,8 @@
      "region": "일부",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-08-08 지정): 아르메니아 접경 5km 구간"
   },
   "AF": {
    "kr": "아프가니스탄",
@@ -1353,7 +1368,9 @@
      "region": "전체",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-08-08 지정): 전 지역",
+   "banAll": true
   },
   "AL": {
    "kr": "알바니아",
@@ -1528,7 +1545,9 @@
      "region": "전체",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-08-08 지정): 전 지역",
+   "banAll": true
   },
   "OM": {
    "kr": "오만",
@@ -1605,7 +1624,8 @@
      "date": ""
     }
    ],
-   "noteKo": "출국권고: 적색경보 지정 지역을 제외한 전지역"
+   "noteKo": "여행금지(2011-01-28 지정): 전 지역 · 출국권고: 적색경보 지정 지역을 제외한 전지역",
+   "banAll": true
   },
   "IQ": {
    "kr": "이라크",
@@ -1620,7 +1640,9 @@
      "region": "전체",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-08-08 지정): 전 지역",
+   "banAll": true
   },
   "IR": {
    "kr": "이란",
@@ -1655,7 +1677,8 @@
      "region": "일부",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-02-08 지정): 이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
   },
   "EG": {
    "kr": "이집트",
@@ -2127,7 +2150,7 @@
      "date": ""
     }
    ],
-   "noteKo": "출국권고: 3,4단계 지정 지역을 제외한 지역"
+   "noteKo": "여행금지(2010-02-03 지정): 북키부주, 남키부주 · 출국권고: 3,4단계 지정 지역을 제외한 지역"
   },
   "KW": {
    "kr": "쿠웨이트",
@@ -2418,7 +2441,8 @@
      "region": "일부",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2022-04-01 지정): 이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
   },
   "PE": {
    "kr": "페루",
@@ -2518,7 +2542,8 @@
      "region": "일부",
      "date": ""
     }
-   ]
+   ],
+   "noteKo": "여행금지(2011-07-01 지정): 민다나오의 잠보앙가, 술루‧바실란‧타위타위 군도"
   },
   "HK": {
    "kr": "홍콩",
@@ -2539,1974 +2564,95 @@
  "adjustments": [],
  "special": [
   {
-   "iso": "GH",
-   "country": "가나",
-   "en": "Ghana",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GA",
-   "country": "가봉",
-   "en": "Gabon",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GY",
-   "country": "가이아나",
-   "en": "Guyana",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GM",
-   "country": "감비아",
-   "en": "Gambia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GT",
-   "country": "과테말라",
-   "en": "Guatemala",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GD",
-   "country": "그레나다",
-   "en": "Grenada",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GR",
-   "country": "그리스",
-   "en": "Greece",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GN",
-   "country": "기니",
-   "en": "Guinea",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GW",
-   "country": "기니비사우",
-   "en": "Guinea-Bissau",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "NA",
-   "country": "나미비아",
-   "en": "Namibia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "NR",
-   "country": "나오에로",
-   "en": "Nauru",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "NG",
-   "country": "나이지리아",
-   "en": "Nigeria",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SS",
-   "country": "남수단",
-   "en": "South Sudan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ZA",
-   "country": "남아프리카공화국",
-   "en": "South Africa",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "NL",
-   "country": "네덜란드",
-   "en": "Netherlands",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
    "iso": "NP",
    "country": "네팔연방",
-   "en": "Nepal",
-   "date": "",
-   "evacTy": "일부",
    "evac": "바그마티 주",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "NO",
-   "country": "노르웨이",
-   "en": "Norway",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "NZ",
-   "country": "뉴질랜드",
-   "en": "New Zealand",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "NU",
-   "country": "니우에",
-   "en": "Niue",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "NE",
-   "country": "니제르",
-   "en": "Niger",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "NI",
-   "country": "니카라과",
-   "en": "Nicaragua",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TW",
-   "country": "대만",
-   "en": "Taiwan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "DK",
-   "country": "덴마크",
-   "en": "Denmark",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "DO",
-   "country": "도미니카공화국",
-   "en": "Dominican Republic",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "DM",
-   "country": "도미니카연방",
-   "en": "Dominica",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "DE",
-   "country": "독일",
-   "en": "Germany",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TL",
-   "country": "동티모르",
-   "en": "Timor-Leste",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LA",
-   "country": "라오스",
-   "en": "Laos",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LR",
-   "country": "라이베리아",
-   "en": "Liberia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LV",
-   "country": "라트비아",
-   "en": "Latvia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "RU",
    "country": "러시아",
-   "en": "Russia",
-   "date": "",
-   "evacTy": "일부",
    "evac": "3, 4단계 지정 지역을 제외한 지역",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LB",
-   "country": "레바논",
-   "en": "Lebanon",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LS",
-   "country": "레소토",
-   "en": "Lesotho",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "RO",
-   "country": "루마니아",
-   "en": "Romania",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LU",
-   "country": "룩셈부르크",
-   "en": "Luxembourg",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "RW",
-   "country": "르완다",
-   "en": "Rwanda",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LY",
-   "country": "리비아",
-   "en": "Libya",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LT",
-   "country": "리투아니아",
-   "en": "Lithuania",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LI",
-   "country": "리히텐슈타인",
-   "en": "Liechtenstein",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MG",
-   "country": "마다가스카르",
-   "en": "Madagascar",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MH",
-   "country": "마셜제도",
-   "en": "Marshall Islands",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "FM",
-   "country": "마이크로네시아연방",
-   "en": "Federated States of Micronesia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MW",
-   "country": "말라위",
-   "en": "Malawi",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MY",
-   "country": "말레이시아",
-   "en": "Malaysia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ML",
-   "country": "말리",
-   "en": "Mali",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MX",
-   "country": "멕시코",
-   "en": "Mexico",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MC",
-   "country": "모나코",
-   "en": "Monaco",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MA",
-   "country": "모로코",
-   "en": "Morocco",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MU",
-   "country": "모리셔스",
-   "en": "Mauritius",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MR",
-   "country": "모리타니아",
-   "en": "Mauritania",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "MZ",
    "country": "모잠비크",
-   "en": "Mozambique",
-   "date": "",
-   "evacTy": "",
    "evac": "에리티 시, 멤버 시",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ME",
-   "country": "몬테네그로",
-   "en": "Montenegro",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MD",
-   "country": "몰도바",
-   "en": "Moldova",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MV",
-   "country": "몰디브",
-   "en": "Maldives",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MT",
-   "country": "몰타",
-   "en": "Malta",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MN",
-   "country": "몽골",
-   "en": "Mongolia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MM",
-   "country": "미얀마",
-   "en": "Myanmar",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "US",
-   "country": "미합중국",
-   "en": "United States of America",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "VU",
-   "country": "바누아투",
-   "en": "Vanuatu",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BH",
-   "country": "바레인",
-   "en": "Bahrain",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BB",
-   "country": "바베이도스",
-   "en": "Barbados",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BS",
-   "country": "바하마",
-   "en": "Bahamas",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BD",
-   "country": "방글라데시",
-   "en": "Bangladesh",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BJ",
-   "country": "베냉",
-   "en": "Benin",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "VE",
-   "country": "베네수엘라볼리바르",
-   "en": "Venezuela",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "VN",
-   "country": "베트남",
-   "en": "Vietnam",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BE",
-   "country": "벨기에",
-   "en": "Belgium",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "BY",
    "country": "벨라루스",
-   "en": "Belarus",
-   "date": "",
-   "evacTy": "",
    "evac": "출국권고 지정 지역을 제외한 전지역",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BZ",
-   "country": "벨리즈",
-   "en": "Belize",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BA",
-   "country": "보스니아헤르체고비나",
-   "en": "Bosnia-Herzegovina",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BW",
-   "country": "보츠와나",
-   "en": "Botswana",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "BO",
    "country": "볼리비아",
-   "en": "Bolivia",
-   "date": "",
-   "evacTy": "일부",
    "evac": "3단계를 제외한 전지역",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BI",
-   "country": "부룬디",
-   "en": "Burundi",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BF",
-   "country": "부르키나파소",
-   "en": "Burkina Faso",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BT",
-   "country": "부탄",
-   "en": "Bhutan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "MK",
-   "country": "북마케도니아",
-   "en": "North Macedonia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BG",
-   "country": "불가리아",
-   "en": "Bulgaria",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BR",
-   "country": "브라질",
-   "en": "Brazil",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "BN",
-   "country": "브루나이",
-   "en": "Brunei",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "WS",
-   "country": "사모아",
-   "en": "Samoa",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SA",
-   "country": "사우디아라비아",
-   "en": "Saudi Arabia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CY",
-   "country": "사이프러스",
-   "en": "Cyprus",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SM",
-   "country": "산마리노",
-   "en": "San Marino",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ST",
-   "country": "상투메프린시페",
-   "en": "Sâo Tomé & Principe",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "SN",
    "country": "세네갈",
-   "en": "Senegal",
-   "date": "",
-   "evacTy": "일부",
    "evac": "바켈(Bakel) 시, 키다라(Kidara) 시,구드리(Goudri) 시,쟈부구(Diabougou) 시",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "RS",
-   "country": "세르비아",
-   "en": "Serbia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SC",
-   "country": "세이셸",
-   "en": "Seychelles",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LC",
-   "country": "세인트루시아",
-   "en": "St. Lucia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "VC",
-   "country": "세인트빈센트그레나딘",
-   "en": "St. Vincent & the Grenadines",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "KN",
-   "country": "세인트키츠네비스",
-   "en": "St. Kitts-Nevis",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SO",
-   "country": "소말리아",
-   "en": "Somalia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SB",
-   "country": "솔로몬제도",
-   "en": "Solomon Islands",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SD",
-   "country": "수단",
-   "en": "Sudan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SR",
-   "country": "수리남",
-   "en": "Suriname",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "LK",
-   "country": "스리랑카",
-   "en": "Sri Lanka",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SE",
-   "country": "스웨덴",
-   "en": "Sweden",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CH",
-   "country": "스위스",
-   "en": "Swiss",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ES",
-   "country": "스페인",
-   "en": "Spain",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SK",
-   "country": "슬로바키아",
-   "en": "Slovakia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SI",
-   "country": "슬로베니아",
-   "en": "Slovenia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SY",
-   "country": "시리아",
-   "en": "Syria",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SL",
-   "country": "시에라리온",
-   "en": "Sierra Leone",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SG",
-   "country": "싱가포르",
-   "en": "Singapore",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AE",
-   "country": "아랍에미리트",
-   "en": "United Arab Emirates : UAE",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AM",
-   "country": "아르메니아",
-   "en": "Armenia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AR",
-   "country": "아르헨티나",
-   "en": "Argentina",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "IS",
-   "country": "아이슬란드",
-   "en": "Iceland",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "HT",
-   "country": "아이티",
-   "en": "Haiti",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "IE",
-   "country": "아일랜드",
-   "en": "Ireland",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AZ",
-   "country": "아제르바이잔",
-   "en": "Azerbaijan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AF",
-   "country": "아프가니스탄",
-   "en": "Afghanistan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AD",
-   "country": "안도라",
-   "en": "Andorra",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AL",
-   "country": "알바니아",
-   "en": "Albania",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "DZ",
-   "country": "알제리",
-   "en": "Algeria",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AO",
-   "country": "앙골라",
-   "en": "Angola",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AG",
-   "country": "앤티가바부다",
-   "en": "Antigua and Barbuda",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ER",
-   "country": "에리트레아",
-   "en": "Eritrea",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SZ",
-   "country": "에스와티니",
-   "en": "Eswatini",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "EE",
-   "country": "에스토니아",
-   "en": "Estonia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "EC",
-   "country": "에콰도르",
-   "en": "Ecuador",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ET",
-   "country": "에티오피아",
-   "en": "Ethiopia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "SV",
-   "country": "엘살바도르",
-   "en": "El Salvador",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GB",
-   "country": "영국",
-   "en": "United Kingdom",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "YE",
-   "country": "예멘",
-   "en": "Yemen",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "OM",
-   "country": "오만",
-   "en": "Oman",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AT",
-   "country": "오스트리아",
-   "en": "Austria",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "HN",
-   "country": "온두라스",
-   "en": "Honduras",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "JO",
    "country": "요르단",
-   "en": "Jordan",
-   "date": "",
-   "evacTy": "일부",
    "evac": "3단계를 제외한 전 지역",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "UG",
    "country": "우간다",
-   "en": "Uganda",
-   "date": "",
-   "evacTy": "전 지역",
    "evac": "전 지역",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "UY",
-   "country": "우루과이",
-   "en": "Uruguay",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "UZ",
-   "country": "우즈베키스탄",
-   "en": "Uzbekistan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "UA",
    "country": "우크라이나",
-   "en": "Ukraine",
-   "date": "",
-   "evacTy": "",
    "evac": "적색경보 지정 지역을 제외한 전지역",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "IQ",
-   "country": "이라크",
-   "en": "Iraq",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "IR",
-   "country": "이란",
-   "en": "Iran",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "IL",
-   "country": "이스라엘",
-   "en": "Israel",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "EG",
-   "country": "이집트",
-   "en": "Egypt",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "IT",
-   "country": "이탈리아",
-   "en": "Italia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "IN",
-   "country": "인도",
-   "en": "India",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ID",
-   "country": "인도네시아",
-   "en": "Indonesia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "JP",
-   "country": "일본",
-   "en": "Japan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "JM",
-   "country": "자메이카",
-   "en": "Jamaica",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ZM",
-   "country": "잠비아",
-   "en": "Zambia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GQ",
-   "country": "적도기니",
-   "en": "Equatorial Guinea",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "GE",
-   "country": "조지아",
-   "en": "Georgia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "CN",
    "country": "중국",
-   "en": "China",
-   "date": "",
-   "evacTy": "일부",
    "evac": "티베트 및 신장위구르자치구 지역",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CF",
-   "country": "중앙아프리카",
-   "en": "Central African Republic",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "DJ",
-   "country": "지부티",
-   "en": "Djibouti",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "ZW",
-   "country": "짐바브웨",
-   "en": "Zimbabwe",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TD",
-   "country": "차드",
-   "en": "Chad",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CZ",
-   "country": "체코",
-   "en": "Czech",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CL",
-   "country": "칠레",
-   "en": "Chile",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CM",
-   "country": "카메룬",
-   "en": "Cameroon",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CV",
-   "country": "카보베르데",
-   "en": "Cabo Verde",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "KZ",
-   "country": "카자흐스탄",
-   "en": "Kazakhstan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "QA",
-   "country": "카타르",
-   "en": "Qatar",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "KH",
-   "country": "캄보디아",
-   "en": "Cambodia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CA",
-   "country": "캐나다",
-   "en": "Canada",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "KE",
-   "country": "케냐",
-   "en": "Kenya",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "KM",
-   "country": "코모로",
-   "en": "Comoros",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "XK",
-   "country": "코소보",
-   "en": "Kosovo",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CR",
-   "country": "코스타리카",
-   "en": "Costa Rica",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CI",
-   "country": "코트디부아르",
-   "en": "Côte D'Ivoire",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CO",
-   "country": "콜롬비아",
-   "en": "Colombia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CG",
-   "country": "콩고",
-   "en": "Congo",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "CD",
    "country": "콩고민주공화국",
-   "en": "Democratic Republic of Congo",
-   "date": "",
-   "evacTy": "일부",
    "evac": "3,4단계 지정 지역을 제외한 지역",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "CU",
    "country": "쿠바",
-   "en": "Cuba",
-   "date": "",
-   "evacTy": "전 지역",
    "evac": "전 지역",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "KW",
-   "country": "쿠웨이트",
-   "en": "Kuwait",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "CK",
-   "country": "쿡제도",
-   "en": "Cook Islands",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "HR",
-   "country": "크로아티아",
-   "en": "Croatia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "KG",
-   "country": "키르기즈공화국",
-   "en": "Kyrgyz Republic",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "KI",
-   "country": "키리바시",
-   "en": "Kiribati",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TJ",
-   "country": "타지키스탄",
-   "en": "Tajikistan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TZ",
-   "country": "탄자니아",
-   "en": "Tanzania",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   },
   {
    "iso": "TH",
    "country": "태국",
-   "en": "Thailand",
-   "date": "",
-   "evacTy": "일부",
    "evac": "치앙센, 매싸이 국경검문소",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TG",
-   "country": "토고",
-   "en": "Togo",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TO",
-   "country": "통가",
-   "en": "Tonga",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TM",
-   "country": "투르크메니스탄",
-   "en": "Turkmenistan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TV",
-   "country": "투발루",
-   "en": "Tuvalu",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TN",
-   "country": "튀니지",
-   "en": "Tunisia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TR",
-   "country": "튀르키예공화국",
-   "en": "Republic of Turkiye",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "TT",
-   "country": "트리니다드토바고",
-   "en": "Trinidad & Tobago",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PA",
-   "country": "파나마",
-   "en": "Panama",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PY",
-   "country": "파라과이",
-   "en": "Paraguay",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PK",
-   "country": "파키스탄",
-   "en": "Pakistan",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PG",
-   "country": "파푸아뉴기니",
-   "en": "Papua New Guinea : PNG",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PW",
-   "country": "팔라우",
-   "en": "Palau",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PS",
-   "country": "팔레스타인",
-   "en": "Palestine",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PE",
-   "country": "페루",
-   "en": "Peru",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PT",
-   "country": "포르투갈",
-   "en": "Portugal",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PL",
-   "country": "폴란드",
-   "en": "Poland",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "FR",
-   "country": "프랑스",
-   "en": "France",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "FJ",
-   "country": "피지",
-   "en": "Fiji",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "FI",
-   "country": "핀란드",
-   "en": "Finland",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "PH",
-   "country": "필리핀",
-   "en": "Philippines",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "HU",
-   "country": "헝가리",
-   "en": "Hungary",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "AU",
-   "country": "호주",
-   "en": "Australia",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
-  },
-  {
-   "iso": "HK",
-   "country": "홍콩",
-   "en": "Hongkong",
-   "date": "",
-   "evacTy": "",
-   "evac": "",
-   "forbTy": "",
-   "forb": ""
+   "forb": "",
+   "date": ""
   }
  ],
  "bans": [
@@ -4671,5 +2817,5 @@
    "date": "2010-02-03"
   }
  ],
- "fetchedAt": "2026-12-17T02:03:20.013Z"
+ "fetchedAt": "2026-12-17T02:08:17.772Z"
 }
