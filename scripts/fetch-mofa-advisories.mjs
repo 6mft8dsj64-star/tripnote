@@ -134,19 +134,45 @@ async function main() {
   const { countries, matched, latest } = normalizeAlarms(alarm.items);
   if (!matched) { console.error("필드 매칭 실패: ISO/경보단계를 못 읽었어요. 위 '샘플 항목 키'로 pick() 후보를 맞춰 주세요."); process.exit(1); }
 
-  // 2) 여행경보 조정 이력(있으면)
+  // 2) 여행경보 변경 이력 — 별도 서비스(CountryWarningHistoryService, 데이터셋 15059195).
+  //    TravelAlarmService2 아래에는 조정 오퍼레이션이 없어요(NO_OPENAPI_SERVICE).
+  //    정확한 오퍼레이션명이 공개 문서로 확인이 안 돼서 후보를 차례로 시도하고 결과를 알려줘요.
+  //    키가 이 데이터셋에 활용신청(승인)돼 있어야 접근돼요(아니면 SERVICE_ACCESS_DENIED).
+  const HISTORY_OPS = [
+    "CountryWarningHistoryService/getCountryWarningHistoryList",
+    "CountryWarningHistoryService/getCountryWarningList",
+    "CountryWarningHistoryService/getCountryWarningHistoryList2",
+    "CountryWarningHistoryService2/getCountryWarningHistoryList2",
+  ];
   let adjustments = [];
-  try {
-    const adj = await callApi(svcKey, "TravelAlarmService2/getTravelAlarmAdjustList2");
-    adjustments = adj.items.slice(0, 40).map((it) => ({
-      date: pick(it, "written_dt", "writtendt", "wrtDt", "regDt", "adjust_dt").slice(0, 10),
-      country: pick(it, "country_nm", "countrynm", "ctryNm"),
-      iso: pick(it, "country_iso_alp2", "countryisoalp2").toUpperCase(),
-      title: pick(it, "title", "subject", "remark", "region_ty"),
-      after: pick(it, "after_alarm_lvl", "afteralarmlvl", "alarm_lvl"),
-    })).filter((x) => x.date || x.country);
-    adjustments.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-  } catch (e) { console.warn("조정 이력 조회는 건너뛰어요:", e.message); }
+  let historyOp = "";
+  for (const op of HISTORY_OPS) {
+    try {
+      const adj = await callApi(svcKey, op);
+      historyOp = op;
+      console.log(`✔ 변경 이력 서비스 확인: ${op} (${adj.items.length}건)`);
+      if (adj.items[0]) console.log("  이력 샘플 키:", Object.keys(adj.items[0]).join(", "));
+      adjustments = adj.items.slice(0, 40).map((it) => ({
+        date: pick(it, "written_dt", "writtendt", "wrtDt", "regDt", "adjust_dt", "chng_dt", "aplcn_dt").slice(0, 10),
+        country: pick(it, "country_nm", "countrynm", "ctryNm"),
+        iso: pick(it, "country_iso_alp2", "countryisoalp2").toUpperCase(),
+        title: pick(it, "title", "subject", "remark", "cn", "region_ty"),
+        after: pick(it, "after_alarm_lvl", "afteralarmlvl", "aft_alarm_lvl", "alarm_lvl"),
+        before: pick(it, "before_alarm_lvl", "beforealarmlvl", "bfr_alarm_lvl"),
+      })).filter((x) => x.date || x.country);
+      adjustments.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+      break;
+    } catch (e) {
+      const m = e.message || "";
+      if (/NO_OPENAPI_SERVICE|없거나 폐기/.test(m)) { console.warn(`  (경로 아님) ${op}`); continue; }
+      if (/ACCESS_DENIED|결과코드 20|권한|등록되지/.test(m)) {
+        console.warn(`  (활용신청 필요) ${op} → 이 키는 '국가별 여행경보 히스토리(데이터셋 15059195)'에 아직 승인되지 않았어요.`);
+        break; // 서비스는 있는데 권한이 없음 → 더 시도 안 함
+      }
+      console.warn(`  (오류) ${op}: ${m.slice(0, 200)}`);
+    }
+  }
+  if (!historyOp) console.log("변경 이력은 생략해요(경로 미확인/미승인). 현재 경보 단계는 정상 수집됐어요.");
 
   const next = {
     source: "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
