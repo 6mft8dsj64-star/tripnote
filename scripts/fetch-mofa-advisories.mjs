@@ -97,6 +97,10 @@ async function callApi(svcKey, path, extra = "") {
     try {
       const r = await fetch(url, { headers: { "User-Agent": "tripnote-mofa-advisories", Accept: "application/json" } });
       const text = await r.text();
+      // data.go.kr 게이트웨이 오류(권한 없음·서비스 없음 등)는 HTTP 200으로도 와요 → 본문에서 직접 감지.
+      const gwErr = /<errMsg>([^<]*)<\/errMsg>|"errMsg"\s*:\s*"([^"]*)"/.exec(text);
+      const gwMsg = /<returnAuthMsg>([^<]*)<\/returnAuthMsg>|"returnAuthMsg"\s*:\s*"([^"]*)"/.exec(text);
+      if (gwErr) throw new Error(`API 오류 ${(gwErr[1] || gwErr[2] || "").trim()}${gwMsg ? ` · ${(gwMsg[1] || gwMsg[2] || "").trim()}` : ""}`);
       if (!r.ok) throw new Error(`HTTP ${r.status} · ${text.slice(0, 160)}`);
       const parsed = parseBody(text);
       if (!okCode(parsed.resultCode)) throw new Error(`API 결과코드 ${parsed.resultCode} (${parsed.resultMsg || "메시지 없음"})`);
@@ -105,8 +109,8 @@ async function callApi(svcKey, path, extra = "") {
     } catch (e) {
       lastErr = e;
       console.warn(`요청 실패(${scheme}): ${e.message}${causeOf(e)}`);
-      // 서버가 응답은 준 경우(HTTP 오류·결과코드)는 스킴을 바꿔도 같으니 재시도 안 해요
-      if (/^HTTP |^API 결과코드/.test(e.message)) break;
+      // 서버가 응답은 준 경우(HTTP 오류·게이트웨이 오류·결과코드)는 스킴을 바꿔도 같으니 재시도 안 해요
+      if (/^HTTP |^API 결과코드|^API 오류/.test(e.message)) break;
     }
   }
   throw lastErr;
@@ -139,10 +143,8 @@ async function main() {
   //    정확한 오퍼레이션명이 공개 문서로 확인이 안 돼서 후보를 차례로 시도하고 결과를 알려줘요.
   //    키가 이 데이터셋에 활용신청(승인)돼 있어야 접근돼요(아니면 SERVICE_ACCESS_DENIED).
   const HISTORY_OPS = [
+    "CountryWarningHistoryService/getCountryHistoryList", // data.go.kr 15059195 공식 경로(XML)
     "CountryWarningHistoryService/getCountryWarningHistoryList",
-    "CountryWarningHistoryService/getCountryWarningList",
-    "CountryWarningHistoryService/getCountryWarningHistoryList2",
-    "CountryWarningHistoryService2/getCountryWarningHistoryList2",
   ];
   let adjustments = [];
   let historyOp = "";
@@ -165,8 +167,8 @@ async function main() {
     } catch (e) {
       const m = e.message || "";
       if (/NO_OPENAPI_SERVICE|없거나 폐기/.test(m)) { console.warn(`  (경로 아님) ${op}`); continue; }
-      if (/ACCESS_DENIED|결과코드 20|권한|등록되지/.test(m)) {
-        console.warn(`  (활용신청 필요) ${op} → 이 키는 '국가별 여행경보 히스토리(데이터셋 15059195)'에 아직 승인되지 않았어요.`);
+      if (/ACCESS_DENIED|LIMITED|결과코드 (20|22|30)|권한|등록되지|접근/.test(m)) {
+        console.warn(`  (활용신청 필요) ${op} → 이 키는 '국가별 여행경보 히스토리(데이터셋 15059195)'에 아직 승인되지 않았어요. [${m.slice(0, 160)}]`);
         break; // 서비스는 있는데 권한이 없음 → 더 시도 안 함
       }
       console.warn(`  (오류) ${op}: ${m.slice(0, 200)}`);
