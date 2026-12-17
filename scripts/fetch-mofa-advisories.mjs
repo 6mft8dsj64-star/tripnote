@@ -125,6 +125,29 @@ async function callApi(svcKey, path, extra = "") {
   throw lastErr;
 }
 
+// 데이터셋별 오퍼레이션 후보를 차례로 시도해 첫 성공을 매핑해 돌려줘요.
+// 결과 { op, items, status }  status: "ok" | "need-apply"(활용신청 필요) | "missing"(경로 못 찾음)
+async function probeService(svcKey, label, datasetNo, ops, mapFn) {
+  for (const op of ops) {
+    try {
+      const res = await callApi(svcKey, op);
+      console.log(`✔ ${label} 확인: ${op} (${res.items.length}건)`);
+      if (res.items[0]) console.log(`  ${label} 샘플 키:`, Object.keys(res.items[0]).join(", "));
+      const items = res.items.map(mapFn).filter(Boolean);
+      return { op, items, status: "ok" };
+    } catch (e) {
+      const m = e.message || "";
+      if (/NO_OPENAPI_SERVICE|없거나 폐기/.test(m)) { console.warn(`  (경로 아님) ${op}`); continue; }
+      if (/NOT_REGISTERED|ACCESS_DENIED|LIMITED|결과코드 (20|22|30)|권한|등록되지|접근/.test(m)) {
+        console.warn(`  (활용신청 필요) ${label} → 키가 데이터셋 ${datasetNo}에 아직 승인 안 됨. [${m.slice(0, 140)}]`);
+        return { op: "", items: [], status: "need-apply" };
+      }
+      console.warn(`  (오류) ${op}: ${m.slice(0, 160)}`);
+    }
+  }
+  return { op: "", items: [], status: "missing" };
+}
+
 async function main() {
   const KEY = (process.env.MOFA_API_KEY || "").trim();
   if (!KEY) {
@@ -147,43 +170,62 @@ async function main() {
   const { countries, matched, latest } = normalizeAlarms(alarm.items);
   if (!matched) { console.error("필드 매칭 실패: ISO/경보단계를 못 읽었어요. 위 '샘플 항목 키'로 pick() 후보를 맞춰 주세요."); process.exit(1); }
 
-  // 2) 여행경보 변경 이력 — 별도 서비스(CountryWarningHistoryService, 데이터셋 15059195).
-  //    TravelAlarmService2 아래에는 조정 오퍼레이션이 없어요(NO_OPENAPI_SERVICE).
-  //    정확한 오퍼레이션명이 공개 문서로 확인이 안 돼서 후보를 차례로 시도하고 결과를 알려줘요.
-  //    키가 이 데이터셋에 활용신청(승인)돼 있어야 접근돼요(아니면 SERVICE_ACCESS_DENIED).
-  const HISTORY_OPS = [
-    "CountryWarningHistoryService/getCountryHistoryList", // data.go.kr 15059195 공식 경로(XML)
+  // 아래 2~4는 모두 '별도 데이터셋'이라 키가 각각 활용신청(승인)돼 있어야 받아져요.
+  // 승인 전이면 자동으로 건너뛰고(현재 경보는 그대로 수집), 승인되면 다음 실행부터 자동 반영돼요.
+
+  // 2) 여행경보 변경 이력(데이터셋 15059195, CountryWarningHistoryService) → 국가별 실제 변경일(기준일)
+  const hist = await probeService(svcKey, "변경 이력", "15059195", [
+    "CountryWarningHistoryService/getCountryHistoryList",
     "CountryWarningHistoryService/getCountryWarningHistoryList",
-  ];
-  let adjustments = [];
-  let historyOp = "";
-  for (const op of HISTORY_OPS) {
-    try {
-      const adj = await callApi(svcKey, op);
-      historyOp = op;
-      console.log(`✔ 변경 이력 서비스 확인: ${op} (${adj.items.length}건)`);
-      if (adj.items[0]) console.log("  이력 샘플 키:", Object.keys(adj.items[0]).join(", "));
-      adjustments = adj.items.slice(0, 40).map((it) => ({
-        date: pick(it, "written_dt", "writtendt", "wrtDt", "regDt", "adjust_dt", "chng_dt", "aplcn_dt").slice(0, 10),
-        country: pick(it, "country_nm", "countrynm", "ctryNm"),
-        iso: pick(it, "country_iso_alp2", "countryisoalp2").toUpperCase(),
-        title: pick(it, "title", "subject", "remark", "cn", "region_ty"),
-        after: pick(it, "after_alarm_lvl", "afteralarmlvl", "aft_alarm_lvl", "alarm_lvl"),
-        before: pick(it, "before_alarm_lvl", "beforealarmlvl", "bfr_alarm_lvl"),
-      })).filter((x) => x.date || x.country);
-      adjustments.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-      break;
-    } catch (e) {
-      const m = e.message || "";
-      if (/NO_OPENAPI_SERVICE|없거나 폐기/.test(m)) { console.warn(`  (경로 아님) ${op}`); continue; }
-      if (/ACCESS_DENIED|LIMITED|결과코드 (20|22|30)|권한|등록되지|접근/.test(m)) {
-        console.warn(`  (활용신청 필요) ${op} → 이 키는 '국가별 여행경보 히스토리(데이터셋 15059195)'에 아직 승인되지 않았어요. [${m.slice(0, 160)}]`);
-        break; // 서비스는 있는데 권한이 없음 → 더 시도 안 함
-      }
-      console.warn(`  (오류) ${op}: ${m.slice(0, 200)}`);
-    }
-  }
-  if (!historyOp) console.log("변경 이력은 생략해요(경로 미확인/미승인). 현재 경보 단계는 정상 수집됐어요.");
+  ], (it) => {
+    const x = {
+      date: pick(it, "written_dt", "writtendt", "wrtDt", "regDt", "adjust_dt", "chng_dt", "aplcn_dt").slice(0, 10),
+      country: pick(it, "country_nm", "countrynm", "ctryNm"),
+      iso: pick(it, "country_iso_alp2", "countryisoalp2").toUpperCase(),
+      title: pick(it, "title", "subject", "remark", "cn", "region_ty"),
+      after: pick(it, "after_alarm_lvl", "afteralarmlvl", "aft_alarm_lvl", "alarm_lvl"),
+      before: pick(it, "before_alarm_lvl", "beforealarmlvl", "bfr_alarm_lvl"),
+    };
+    return x.date || x.country ? x : null;
+  });
+  const adjustments = hist.items.sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 60);
+
+  // 3) 특별여행주의보(데이터셋 15076244) → 2.5단계 표시용. 경로 미확인이라 후보를 시도(승인 후 로그로 확정).
+  const spec = await probeService(svcKey, "특별여행주의보", "15076244", [
+    "SpcafrtrvlwarnService/getSpcafrtrvlwarnList",
+    "TravelAlarmService2/getSpecialTravelAlarmList2",
+    "SpecialTravelAlarmService/getSpecialTravelAlarmList",
+  ], (it) => {
+    const x = {
+      iso: pick(it, "country_iso_alp2", "countryisoalp2", "iso").toUpperCase(),
+      country: pick(it, "country_nm", "countrynm", "ctryNm"),
+      region: pick(it, "region_ty", "region", "area", "remark"),
+      from: pick(it, "begin_dt", "bgng_dt", "start_dt", "written_dt").slice(0, 10),
+      to: pick(it, "end_dt", "expi_dt", "finish_dt").slice(0, 10),
+    };
+    return x.iso || x.country ? x : null;
+  });
+
+  // 4) 여행금지제도(데이터셋 15000504, TravelBanService) → 여행금지 지역 상세
+  const ban = await probeService(svcKey, "여행금지", "15000504", [
+    "TravelBanService/getTravelBanList",
+    "TravelBanService2/getTravelBanList2",
+  ], (it) => {
+    const x = {
+      iso: pick(it, "country_iso_alp2", "countryisoalp2", "iso").toUpperCase(),
+      country: pick(it, "country_nm", "countrynm", "ctryNm"),
+      region: pick(it, "region_ty", "region", "area", "remark"),
+      from: pick(it, "begin_dt", "bgng_dt", "start_dt", "written_dt").slice(0, 10),
+    };
+    return x.iso || x.country ? x : null;
+  });
+
+  const skipped = [
+    hist.status !== "ok" && "변경 이력(15059195)",
+    spec.status !== "ok" && "특별여행주의보(15076244)",
+    ban.status !== "ok" && "여행금지(15000504)",
+  ].filter(Boolean);
+  if (skipped.length) console.log(`건너뜀(활용신청/경로 대기): ${skipped.join(", ")} · 현재 경보 단계는 정상 수집됐어요.`);
 
   // 히스토리가 있으면 국가별 '기준일(최근 변경일)'을 채워요 → 사이트가 off.updated 로 실제 날짜를 보여줘요.
   let latestAdj = "";
@@ -191,13 +233,20 @@ async function main() {
     if (a.date && a.date > latestAdj) latestAdj = a.date;
     if (a.iso && a.date && countries[a.iso] && a.date > (countries[a.iso].updated || "")) countries[a.iso].updated = a.date;
   }
+  // 특별여행주의보가 있으면 해당 국가에 special 표시(사이트가 2.5단계로 보여줘요).
+  for (const s of spec.items) {
+    if (s.iso && countries[s.iso]) countries[s.iso].special = true;
+  }
 
   const next = {
     source: "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
     sourceUrl: "https://www.0404.go.kr/",
     updated: latest || latestAdj || kstDay(),
-    countsBy: { countries: Object.keys(countries).length, rows: matched, adjustments: adjustments.length },
-    countries, adjustments,
+    countsBy: {
+      countries: Object.keys(countries).length, rows: matched,
+      adjustments: adjustments.length, special: spec.items.length, bans: ban.items.length,
+    },
+    countries, adjustments, special: spec.items, bans: ban.items,
   };
 
   let old = null;
