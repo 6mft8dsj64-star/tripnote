@@ -228,10 +228,43 @@ async function main() {
     return x.iso || x.country ? x : null;
   });
 
+  // 5) 사건사고 유형(데이터셋 15076236, CountryAccidentService2) → 나라별 자주 발생하는 사건·사고 유형(치안 팁).
+  const acc = await probeService(svcKey, "사건사고 유형", "15076236", [
+    "CountryAccidentService2/getCountryAccidentList2",
+    "CountryAccidentService2/getCountryAccidentList",
+    "CountryAccidentService/getCountryAccidentList",
+  ], (it) => {
+    const x = {
+      iso: pick(it, "country_iso_alp2", "countryisoalp2", "isoCode", "iso").toUpperCase(),
+      country: pick(it, "country_nm", "countryName", "countrynm"),
+      type: pick(it, "accident_ty", "accidentty", "acdnt_ty", "sfpsn_ty", "type", "incident_ty"),
+      year: pick(it, "occrn_year", "happen_year", "year", "written_dt").replace(/[^0-9]/g, "").slice(0, 4),
+      content: pick(it, "remark", "cn", "content", "acdnt_cn", "sfpsn_cn"),
+    };
+    return (x.iso || x.country) && (x.type || x.content) ? x : null;
+  });
+
+  // 6) 국가·지역별 치안환경(데이터셋 15099532) → 나라별 치안 상황 설명. 서비스명 미확정이라 후보 시도.
+  const sec = await probeService(svcKey, "치안환경", "15099532", [
+    "CountrySafetyService6/getCountrySafetyList6",
+    "CountrySecurityService/getCountrySecurityList",
+    "CountrySafetyService2/getCountrySafetyList2",
+    "PublicOrderService/getPublicOrderList",
+  ], (it) => {
+    const x = {
+      iso: pick(it, "country_iso_alp2", "countryisoalp2", "isoCode", "iso").toUpperCase(),
+      country: pick(it, "country_nm", "countryName", "countrynm"),
+      text: pick(it, "remark", "cn", "content", "security_cn", "scrty_cn", "public_order"),
+    };
+    return (x.iso || x.country) && x.text ? x : null;
+  });
+
   const skipped = [
     hist.status !== "ok" && "변경 이력(15059195·공공기관용)",
     spec.status !== "ok" && "특별여행경보(15076244)",
     ban.status !== "ok" && "여행금지(15000504)",
+    acc.status !== "ok" && "사건사고 유형(15076236)",
+    sec.status !== "ok" && "치안환경(15099532)",
   ].filter(Boolean);
   if (skipped.length) console.log(`건너뜀: ${skipped.join(", ")} · 현재 경보 단계는 정상 수집됐어요.`);
 
@@ -278,6 +311,26 @@ async function main() {
     if (whole) countries[iso].banAll = true; // 전 지역 여행금지
   }
 
+  // 치안 팁(한국어): 사건사고 유형은 자주 발생하는 유형을 모아서, 치안환경은 설명문을 붙여요.
+  const accTypes = {}; // iso -> Set(유형)
+  for (const a of acc.items) {
+    const iso = resolveIso(a);
+    if (!iso) continue;
+    const ty = (a.type || "").trim();
+    if (!ty) continue;
+    (accTypes[iso] ||= new Set()).add(ty);
+  }
+  for (const [iso, set] of Object.entries(accTypes)) {
+    const list = [...set].slice(0, 6).join(", ");
+    if (list) countries[iso].tipKo = `자주 발생하는 사건·사고: ${list}`;
+  }
+  for (const s of sec.items) {
+    const iso = resolveIso(s);
+    if (!iso || !s.text || !s.text.trim()) continue;
+    const t = s.text.trim().replace(/\s+/g, " ").slice(0, 300);
+    countries[iso].tipKo = countries[iso].tipKo ? `${countries[iso].tipKo} · ${t}` : t;
+  }
+
   const next = {
     source: "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
     sourceUrl: "https://www.0404.go.kr/",
@@ -285,6 +338,7 @@ async function main() {
     countsBy: {
       countries: Object.keys(countries).length, rows: matched,
       adjustments: adjustments.length, special: specKept.length, bans: ban.items.length,
+      tips: Object.values(countries).filter((c) => c.tipKo).length,
     },
     countries, adjustments, special: specKept, bans: ban.items,
   };

@@ -400,6 +400,7 @@
       <div class="safe-d">${t(`safe.d${sf.main == null ? "Unknown" : lvKey(sf.main).slice(1)}`)}</div>
       ${parts ? `<div class="safe-d">${parts}</div>` : ""}
       ${official ? `<div class="safe-d off">${official}</div>` : ""}
+      ${lang === "ko" && off && off.tipKo ? `<div class="safe-d tip">💡 ${esc(off.tipKo)}</div>` : ""}
       <div class="safe-src">${t("safe.src", { d: esc(date) })} <a href="${safeUrl(sf)}" target="_blank" rel="noopener">${t("safe.link")}</a></div>
     </div>`;
   }
