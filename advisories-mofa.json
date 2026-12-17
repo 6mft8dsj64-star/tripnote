@@ -5,7 +5,9 @@
  "countsBy": {
   "countries": 146,
   "rows": 211,
-  "adjustments": 0
+  "adjustments": 0,
+  "special": 0,
+  "bans": 0
  },
  "countries": {
   "GH": {
@@ -2525,5 +2527,7 @@
   }
  },
  "adjustments": [],
- "fetchedAt": "2026-12-17T01:39:11.471Z"
+ "special": [],
+ "bans": [],
+ "fetchedAt": "2026-12-17T01:50:49.462Z"
 }
