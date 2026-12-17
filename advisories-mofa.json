@@ -11,6 +11,7 @@
   "GH": {
    "kr": "가나",
    "en": "Ghana",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -25,6 +26,7 @@
   "GA": {
    "kr": "가봉",
    "en": "Gabon",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -39,6 +41,7 @@
   "GY": {
    "kr": "가이아나",
    "en": "Guyana",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -53,6 +56,7 @@
   "GM": {
    "kr": "감비아",
    "en": "Gambia",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -67,6 +71,7 @@
   "GT": {
    "kr": "과테말라",
    "en": "Guatemala",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -81,6 +86,7 @@
   "GR": {
    "kr": "그리스",
    "en": "Greece",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -95,6 +101,7 @@
   "GN": {
    "kr": "기니",
    "en": "Guinea",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -109,6 +116,7 @@
   "GW": {
    "kr": "기니비사우",
    "en": "Guinea-Bissau",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -123,6 +131,7 @@
   "NA": {
    "kr": "나미비아",
    "en": "Namibia",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -137,6 +146,7 @@
   "NR": {
    "kr": "나오에로",
    "en": "Nauru",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -151,6 +161,7 @@
   "NG": {
    "kr": "나이지리아",
    "en": "Nigeria",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -170,6 +181,7 @@
   "SS": {
    "kr": "남수단",
    "en": "South Sudan",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -184,6 +196,7 @@
   "ZA": {
    "kr": "남아프리카공화국",
    "en": "South Africa",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -198,6 +211,7 @@
   "NE": {
    "kr": "니제르",
    "en": "Niger",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -217,6 +231,7 @@
   "NI": {
    "kr": "니카라과",
    "en": "Nicaragua",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -231,6 +246,7 @@
   "DK": {
    "kr": "덴마크",
    "en": "Denmark",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -245,6 +261,7 @@
   "DO": {
    "kr": "도미니카공화국",
    "en": "Dominican Republic",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -259,6 +276,7 @@
   "TL": {
    "kr": "동티모르",
    "en": "Timor-Leste",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -273,6 +291,7 @@
   "LA": {
    "kr": "라오스",
    "en": "Laos",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -292,6 +311,7 @@
   "LR": {
    "kr": "라이베리아",
    "en": "Liberia",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -306,6 +326,7 @@
   "RU": {
    "kr": "러시아",
    "en": "Russia",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -325,6 +346,7 @@
   "LB": {
    "kr": "레바논",
    "en": "Lebanon",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -344,6 +366,7 @@
   "LS": {
    "kr": "레소토",
    "en": "Lesotho",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -358,6 +381,7 @@
   "RO": {
    "kr": "루마니아",
    "en": "Romania",
+   "base": 0,
    "max": 2,
    "special": false,
    "updated": "",
@@ -372,6 +396,7 @@
   "RW": {
    "kr": "르완다",
    "en": "Rwanda",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -391,6 +416,7 @@
   "LY": {
    "kr": "리비아",
    "en": "Libya",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -405,6 +431,7 @@
   "LT": {
    "kr": "리투아니아",
    "en": "Lithuania",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -419,6 +446,7 @@
   "LI": {
    "kr": "리히텐슈타인",
    "en": "Liechtenstein",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -433,6 +461,7 @@
   "MG": {
    "kr": "마다가스카르",
    "en": "Madagascar",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -447,6 +476,7 @@
   "MH": {
    "kr": "마셜제도",
    "en": "Marshall Islands",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -461,6 +491,7 @@
   "FM": {
    "kr": "마이크로네시아연방",
    "en": "Federated States of Micronesia",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -475,6 +506,7 @@
   "MW": {
    "kr": "말라위",
    "en": "Malawi",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -489,6 +521,7 @@
   "MY": {
    "kr": "말레이시아",
    "en": "Malaysia",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -513,6 +546,7 @@
   "ML": {
    "kr": "말리",
    "en": "Mali",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -527,6 +561,7 @@
   "MX": {
    "kr": "멕시코",
    "en": "Mexico",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -546,6 +581,7 @@
   "MA": {
    "kr": "모로코",
    "en": "Morocco",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -570,6 +606,7 @@
   "MR": {
    "kr": "모리타니아",
    "en": "Mauritania",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -589,6 +626,7 @@
   "MZ": {
    "kr": "모잠비크",
    "en": "Mozambique",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -608,6 +646,7 @@
   "MV": {
    "kr": "몰디브",
    "en": "Maldives",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -622,6 +661,7 @@
   "MT": {
    "kr": "몰타",
    "en": "Malta",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -636,6 +676,7 @@
   "MN": {
    "kr": "몽골",
    "en": "Mongolia",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -650,6 +691,7 @@
   "MM": {
    "kr": "미얀마",
    "en": "Myanmar",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -669,6 +711,7 @@
   "US": {
    "kr": "미합중국",
    "en": "United States of America",
+   "base": 0,
    "max": 1,
    "special": false,
    "updated": "",
@@ -683,6 +726,7 @@
   "VU": {
    "kr": "바누아투",
    "en": "Vanuatu",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -697,6 +741,7 @@
   "BH": {
    "kr": "바레인",
    "en": "Bahrain",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -711,6 +756,7 @@
   "BD": {
    "kr": "방글라데시",
    "en": "Bangladesh",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -730,6 +776,7 @@
   "BJ": {
    "kr": "베냉",
    "en": "Benin",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -749,6 +796,7 @@
   "VE": {
    "kr": "베네수엘라볼리바르",
    "en": "Venezuela",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -763,6 +811,7 @@
   "VN": {
    "kr": "베트남",
    "en": "Vietnam",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -777,6 +826,7 @@
   "BE": {
    "kr": "벨기에",
    "en": "Belgium",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -791,6 +841,7 @@
   "BY": {
    "kr": "벨라루스",
    "en": "Belarus",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -810,6 +861,7 @@
   "BZ": {
    "kr": "벨리즈",
    "en": "Belize",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -824,6 +876,7 @@
   "BA": {
    "kr": "보스니아헤르체고비나",
    "en": "Bosnia-Herzegovina",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -838,6 +891,7 @@
   "BW": {
    "kr": "보츠와나",
    "en": "Botswana",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -852,6 +906,7 @@
   "BO": {
    "kr": "볼리비아",
    "en": "Bolivia",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -866,6 +921,7 @@
   "BI": {
    "kr": "부룬디",
    "en": "Burundi",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -885,6 +941,7 @@
   "BF": {
    "kr": "부르키나파소",
    "en": "Burkina Faso",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -899,6 +956,7 @@
   "BT": {
    "kr": "부탄",
    "en": "Bhutan",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -913,6 +971,7 @@
   "BR": {
    "kr": "브라질",
    "en": "Brazil",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -927,6 +986,7 @@
   "SA": {
    "kr": "사우디아라비아",
    "en": "Saudi Arabia",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -941,6 +1001,7 @@
   "CY": {
    "kr": "사이프러스",
    "en": "Cyprus",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -965,6 +1026,7 @@
   "SM": {
    "kr": "산마리노",
    "en": "San Marino",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -979,6 +1041,7 @@
   "ST": {
    "kr": "상투메프린시페",
    "en": "Sâo Tomé & Principe",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -993,6 +1056,7 @@
   "SN": {
    "kr": "세네갈",
    "en": "Senegal",
+   "base": 0,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1007,6 +1071,7 @@
   "SO": {
    "kr": "소말리아",
    "en": "Somalia",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1021,6 +1086,7 @@
   "SB": {
    "kr": "솔로몬제도",
    "en": "Solomon Islands",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1035,6 +1101,7 @@
   "SD": {
    "kr": "수단",
    "en": "Sudan",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1049,6 +1116,7 @@
   "SR": {
    "kr": "수리남",
    "en": "Suriname",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1063,6 +1131,7 @@
   "LK": {
    "kr": "스리랑카",
    "en": "Sri Lanka",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1077,6 +1146,7 @@
   "CH": {
    "kr": "스위스",
    "en": "Swiss",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1091,6 +1161,7 @@
   "ES": {
    "kr": "스페인",
    "en": "Spain",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1105,6 +1176,7 @@
   "SI": {
    "kr": "슬로베니아",
    "en": "Slovenia",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1119,6 +1191,7 @@
   "SY": {
    "kr": "시리아",
    "en": "Syria",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1138,6 +1211,7 @@
   "SL": {
    "kr": "시에라리온",
    "en": "Sierra Leone",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1152,6 +1226,7 @@
   "AE": {
    "kr": "아랍에미리트",
    "en": "United Arab Emirates : UAE",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1166,6 +1241,7 @@
   "AM": {
    "kr": "아르메니아",
    "en": "Armenia",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1190,6 +1266,7 @@
   "AR": {
    "kr": "아르헨티나",
    "en": "Argentina",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1204,6 +1281,7 @@
   "IS": {
    "kr": "아이슬란드",
    "en": "Iceland",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1218,6 +1296,7 @@
   "HT": {
    "kr": "아이티",
    "en": "Haiti",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1232,6 +1311,7 @@
   "AZ": {
    "kr": "아제르바이잔",
    "en": "Azerbaijan",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1256,6 +1336,7 @@
   "AF": {
    "kr": "아프가니스탄",
    "en": "Afghanistan",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1270,6 +1351,7 @@
   "AL": {
    "kr": "알바니아",
    "en": "Albania",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1284,6 +1366,7 @@
   "DZ": {
    "kr": "알제리",
    "en": "Algeria",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1308,6 +1391,7 @@
   "AO": {
    "kr": "앙골라",
    "en": "Angola",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1322,6 +1406,7 @@
   "ER": {
    "kr": "에리트레아",
    "en": "Eritrea",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1341,6 +1426,7 @@
   "SZ": {
    "kr": "에스와티니",
    "en": "Eswatini",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1355,6 +1441,7 @@
   "EC": {
    "kr": "에콰도르",
    "en": "Ecuador",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1374,6 +1461,7 @@
   "ET": {
    "kr": "에티오피아",
    "en": "Ethiopia",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1393,6 +1481,7 @@
   "SV": {
    "kr": "엘살바도르",
    "en": "El Salvador",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1407,6 +1496,7 @@
   "GB": {
    "kr": "영국",
    "en": "United Kingdom",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1421,6 +1511,7 @@
   "YE": {
    "kr": "예멘",
    "en": "Yemen",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1435,6 +1526,7 @@
   "OM": {
    "kr": "오만",
    "en": "Oman",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1449,6 +1541,7 @@
   "AT": {
    "kr": "오스트리아",
    "en": "Austria",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1463,6 +1556,7 @@
   "HN": {
    "kr": "온두라스",
    "en": "Honduras",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1477,6 +1571,7 @@
   "JO": {
    "kr": "요르단",
    "en": "Jordan",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1491,6 +1586,7 @@
   "UA": {
    "kr": "우크라이나",
    "en": "Ukraine",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1505,6 +1601,7 @@
   "IQ": {
    "kr": "이라크",
    "en": "Iraq",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1519,6 +1616,7 @@
   "IR": {
    "kr": "이란",
    "en": "Iran",
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1533,6 +1631,7 @@
   "IL": {
    "kr": "이스라엘",
    "en": "Israel",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1552,6 +1651,7 @@
   "EG": {
    "kr": "이집트",
    "en": "Egypt",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1576,6 +1676,7 @@
   "IT": {
    "kr": "이탈리아",
    "en": "Italia",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1590,6 +1691,7 @@
   "IN": {
    "kr": "인도",
    "en": "India",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1609,6 +1711,7 @@
   "ID": {
    "kr": "인도네시아",
    "en": "Indonesia",
+   "base": 0,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1628,6 +1731,7 @@
   "JP": {
    "kr": "일본",
    "en": "Japan",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1642,6 +1746,7 @@
   "JM": {
    "kr": "자메이카",
    "en": "Jamaica",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1661,6 +1766,7 @@
   "ZM": {
    "kr": "잠비아",
    "en": "Zambia",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1675,6 +1781,7 @@
   "GQ": {
    "kr": "적도기니",
    "en": "Equatorial Guinea",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1689,6 +1796,7 @@
   "GE": {
    "kr": "조지아",
    "en": "Georgia",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1708,6 +1816,7 @@
   "CN": {
    "kr": "중국",
    "en": "China",
+   "base": 0,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1722,6 +1831,7 @@
   "CF": {
    "kr": "중앙아프리카",
    "en": "Central African Republic",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1736,6 +1846,7 @@
   "DJ": {
    "kr": "지부티",
    "en": "Djibouti",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1755,6 +1866,7 @@
   "ZW": {
    "kr": "짐바브웨",
    "en": "Zimbabwe",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -1769,6 +1881,7 @@
   "TD": {
    "kr": "차드",
    "en": "Chad",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1783,6 +1896,7 @@
   "CL": {
    "kr": "칠레",
    "en": "Chile",
+   "base": 0,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1802,6 +1916,7 @@
   "CM": {
    "kr": "카메룬",
    "en": "Cameroon",
+   "base": 2,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1821,6 +1936,7 @@
   "QA": {
    "kr": "카타르",
    "en": "Qatar",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1835,6 +1951,7 @@
   "KH": {
    "kr": "캄보디아",
    "en": "Cambodia",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1859,6 +1976,7 @@
   "KE": {
    "kr": "케냐",
    "en": "Kenya",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1878,6 +1996,7 @@
   "KM": {
    "kr": "코모로",
    "en": "Comoros",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1892,6 +2011,7 @@
   "XK": {
    "kr": "코소보",
    "en": "Kosovo",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1911,6 +2031,7 @@
   "CR": {
    "kr": "코스타리카",
    "en": "Costa Rica",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1925,6 +2046,7 @@
   "CI": {
    "kr": "코트디부아르",
    "en": "Côte D'Ivoire",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1944,6 +2066,7 @@
   "CO": {
    "kr": "콜롬비아",
    "en": "Colombia",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -1963,6 +2086,7 @@
   "CG": {
    "kr": "콩고",
    "en": "Congo",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -1977,6 +2101,7 @@
   "CD": {
    "kr": "콩고민주공화국",
    "en": "Democratic Republic of Congo",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -1996,6 +2121,7 @@
   "KW": {
    "kr": "쿠웨이트",
    "en": "Kuwait",
+   "base": 3,
    "max": 3,
    "special": false,
    "updated": "",
@@ -2010,6 +2136,7 @@
   "KI": {
    "kr": "키리바시",
    "en": "Kiribati",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -2024,6 +2151,7 @@
   "TJ": {
    "kr": "타지키스탄",
    "en": "Tajikistan",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -2043,6 +2171,7 @@
   "TZ": {
    "kr": "탄자니아",
    "en": "Tanzania",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -2062,6 +2191,7 @@
   "TH": {
    "kr": "태국",
    "en": "Thailand",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -2086,6 +2216,7 @@
   "TG": {
    "kr": "토고",
    "en": "Togo",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -2100,6 +2231,7 @@
   "TM": {
    "kr": "투르크메니스탄",
    "en": "Turkmenistan",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -2114,6 +2246,7 @@
   "TN": {
    "kr": "튀니지",
    "en": "Tunisia",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -2138,6 +2271,7 @@
   "TR": {
    "kr": "튀르키예공화국",
    "en": "Republic of Turkiye",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -2162,6 +2296,7 @@
   "TT": {
    "kr": "트리니다드토바고",
    "en": "Trinidad & Tobago",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -2176,6 +2311,7 @@
   "PA": {
    "kr": "파나마",
    "en": "Panama",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -2195,6 +2331,7 @@
   "PY": {
    "kr": "파라과이",
    "en": "Paraguay",
+   "base": 2,
    "max": 2,
    "special": false,
    "updated": "",
@@ -2209,6 +2346,7 @@
   "PK": {
    "kr": "파키스탄",
    "en": "Pakistan",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -2233,6 +2371,7 @@
   "PG": {
    "kr": "파푸아뉴기니",
    "en": "Papua New Guinea : PNG",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -2252,6 +2391,7 @@
   "PS": {
    "kr": "팔레스타인",
    "en": "Palestine",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -2271,6 +2411,7 @@
   "PE": {
    "kr": "페루",
    "en": "Peru",
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
@@ -2290,6 +2431,7 @@
   "PL": {
    "kr": "폴란드",
    "en": "Poland",
+   "base": 0,
    "max": 2,
    "special": false,
    "updated": "",
@@ -2309,6 +2451,7 @@
   "FR": {
    "kr": "프랑스",
    "en": "France",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -2323,6 +2466,7 @@
   "FJ": {
    "kr": "피지",
    "en": "Fiji",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -2337,6 +2481,7 @@
   "PH": {
    "kr": "필리핀",
    "en": "Philippines",
+   "base": 0,
    "max": 4,
    "special": false,
    "updated": "",
@@ -2366,6 +2511,7 @@
   "HK": {
    "kr": "홍콩",
    "en": "Hongkong",
+   "base": 1,
    "max": 1,
    "special": false,
    "updated": "",
@@ -2379,5 +2525,5 @@
   }
  },
  "adjustments": [],
- "fetchedAt": "2026-12-17T01:23:14.304Z"
+ "fetchedAt": "2026-12-17T01:39:11.471Z"
 }
