@@ -3,9 +3,9 @@
    main = 주요 관광 도시가 속한 지역의 단계, max = 그 나라 안에서 가장 높은 단계
    단계: 0 경보 없음 · 1 여행유의 · 2 여행자제 · 2.5 특별여행주의보 · 3 출국권고 · 4 여행금지 · null 확인 못 함(단계를 표시하지 않음)
    parts = 높은 단계가 걸린 지역 (한국어, 영어) / id = 0404.go.kr 국가 페이지 번호
-   근거: 외교부 보도자료(2026 상반기 정기조정, 중동 7개국 3단계 상향 2026-03-08, 사우디 3단계 2026-10-11 등)와
+   근거: 외교부 보도자료(2026 상·하반기 정기조정, 중동 7개국 3단계 상향 2026-03-08, 사우디 3단계 2026-10-11, 하반기 정기조정 2026-12-23 등)와
         0404.go.kr 국가별 페이지 검색 결과 */
-const SAFETY_CHECKED = "2026-12-22";
+const SAFETY_CHECKED = "2026-12-23";
 const SAFETY = {
   jp: { main: 0, max: 0, id: 183 },
   cn: { main: null, max: 2.5, parts: ["티베트·신장위구르 자치구 특별여행주의보", "Special advisory for Tibet and Xinjiang"] },
@@ -17,7 +17,7 @@ const SAFETY = {
   th: { main: 1, max: 3, id: 260, parts: ["남부 송클라(말레이시아 접경)·파타니·나라티왓·얄라주, 캄보디아 국경 50km 이내 3단계 · 딱주 2단계", "Level 3: southern Songkhla (Malaysian border), Pattani, Narathiwat, Yala and within 50 km of the Cambodian border · Level 2: Tak"] },
   ph: { main: null, max: 4, parts: ["민다나오 잠보앙가 반도, 술루·바실란·타위타위 군도 4단계(여행금지)", "Level 4 (travel ban): Zamboanga Peninsula and the Sulu, Basilan and Tawi-Tawi islands (Mindanao)"] },
   id: { main: 1, max: 2, parts: ["서파푸아·파푸아·말루쿠·아체주 2단계 · 발리 등 나머지 1단계 · 중부칼리만탄주 특별여행주의보는 2026-11-17 해제", "Level 2: West Papua, Papua, Maluku, Aceh · level 1 elsewhere incl. Bali · Central Kalimantan special advisory lifted 2026-11-17"] },
-  kh: { main: 1, max: 3, id: 259, parts: ["시하누크빌시·캄폿주 보코산·바벳시·포이펫시, 태국 국경 50km 이내 3단계 · 시하누크빌주 2단계", "Level 3: Sihanoukville city, Bokor (Kampot), Bavet, Poipet and within 50 km of the Thai border · Level 2: Preah Sihanouk province"] },
+  kh: { main: 1, max: 3, id: 259, parts: ["캄폿주 보코산·포이펫시, 태국 국경 50km 이내 3단계 · 시하누크빌시·바벳시는 2026-12-23 2단계로 하향(하반기 정기조정)", "Level 3: Bokor (Kampot), Poipet and within 50 km of the Thai border · Sihanoukville city and Bavet lowered to level 2 on 2026-12-23"] },
   la: { main: null, max: 4, parts: ["골든트라이앵글 경제특구 여행금지(취업 사기 피해)", "Travel ban: Golden Triangle Special Economic Zone (job-scam victims)"] },
   np: { main: 2.5, max: 2.5, parts: ["카트만두가 있는 바그마티주 특별여행주의보 유지(2026-08-28 홍수로 발령, 12-02 연장) · 포카라가 있는 간다키주와 룸비니·코시주는 2026-12-02 2단계로 하향 · 그 밖의 지역 1단계", "Special advisory remains for Bagmati incl. Kathmandu (issued 2026-08-28 after floods, extended 12-02) · Gandaki (Pokhara), Lumbini and Koshi lowered to level 2 on 2026-12-02 · level 1 elsewhere"] },
   lk: { main: 1, max: 1 },
@@ -35,6 +35,7 @@ const SAFETY = {
   ch: { main: 1, max: 1 },
   it: { main: 1, max: 1, id: 179 },
   es: { main: 1, max: 1 },
+  pt: { main: 1, max: 1, parts: ["대규모 시위 확산으로 2026-12-23 전역 1단계(여행유의) 발령", "Whole country placed on level 1 on 2026-12-23 amid widespread protests"] },
   pl: { main: 1, max: 2, parts: ["우크라이나 접경 30km 2단계", "Level 2 within 30 km of the Ukrainian border"] },
   rs: { main: 1, max: 1, id: 287 },
   ge: { main: null, max: 3, parts: ["일부 지역 2·3단계 (압하지야·남오세티야 등 분쟁 지역)", "Levels 2–3 in some areas (disputed regions such as Abkhazia and South Ossetia)"] },
