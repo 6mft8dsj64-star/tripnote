@@ -1,10 +1,10 @@
 {
  "source": "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
  "sourceUrl": "https://www.0404.go.kr/",
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "countsBy": {
-  "countries": 146,
-  "rows": 211,
+  "countries": 147,
+  "rows": 213,
   "adjustments": 0,
   "special": 13,
   "bans": 20,
@@ -214,19 +214,14 @@
   "NE": {
    "kr": "니제르",
    "en": "Niger",
-   "base": 0,
+   "base": 4,
    "max": 4,
    "special": false,
    "updated": "",
    "regions": [
     {
      "lvl": 4,
-     "region": "일부",
-     "date": ""
-    },
-    {
-     "lvl": 3,
-     "region": "일부",
+     "region": "전체",
      "date": ""
     }
    ]
@@ -535,7 +530,7 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 1,
+     "lvl": 3,
      "region": "일부",
      "date": ""
     },
@@ -545,7 +540,7 @@
      "date": ""
     },
     {
-     "lvl": 3,
+     "lvl": 1,
      "region": "일부",
      "date": ""
     }
@@ -575,12 +570,12 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 3,
+     "lvl": 2,
      "region": "일부",
      "date": ""
     },
     {
-     "lvl": 2,
+     "lvl": 3,
      "region": "일부",
      "date": ""
     }
@@ -806,14 +801,19 @@
   "VE": {
    "kr": "베네수엘라볼리바르",
    "en": "Venezuela",
-   "base": 3,
+   "base": 0,
    "max": 3,
    "special": false,
    "updated": "",
    "regions": [
     {
      "lvl": 3,
-     "region": "전체",
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
+     "region": "일부",
      "date": ""
     }
    ]
@@ -953,14 +953,19 @@
   "BF": {
    "kr": "부르키나파소",
    "en": "Burkina Faso",
-   "base": 3,
-   "max": 3,
+   "base": 0,
+   "max": 4,
    "special": false,
    "updated": "",
    "regions": [
     {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
      "lvl": 3,
-     "region": "전체",
+     "region": "일부",
      "date": ""
     }
    ]
@@ -1339,17 +1344,17 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 4,
-     "region": "일부",
-     "date": ""
-    },
-    {
      "lvl": 3,
      "region": "일부",
      "date": ""
     },
     {
      "lvl": 1,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 4,
      "region": "일부",
      "date": ""
     }
@@ -1886,12 +1891,12 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 2,
+     "lvl": 3,
      "region": "일부",
      "date": ""
     },
     {
-     "lvl": 3,
+     "lvl": 2,
      "region": "일부",
      "date": ""
     }
@@ -2313,17 +2318,17 @@
    "updated": "",
    "regions": [
     {
+     "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
      "lvl": 2,
      "region": "일부",
      "date": ""
     },
     {
      "lvl": 1,
-     "region": "일부",
-     "date": ""
-    },
-    {
-     "lvl": 3,
      "region": "일부",
      "date": ""
     }
@@ -2461,6 +2466,21 @@
     {
      "lvl": 2,
      "region": "일부",
+     "date": ""
+    }
+   ]
+  },
+  "PT": {
+   "kr": "포르투갈",
+   "en": "Portugal",
+   "base": 1,
+   "max": 1,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 1,
+     "region": "전체",
      "date": ""
     }
    ]
@@ -2818,5 +2838,5 @@
    "date": "2010-02-03"
   }
  ],
- "fetchedAt": "2026-12-23T01:25:15.350Z"
+ "fetchedAt": "2026-12-25T01:21:36.204Z"
 }
