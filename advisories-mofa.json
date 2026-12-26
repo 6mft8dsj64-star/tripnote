@@ -1,7 +1,7 @@
 {
  "source": "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
  "sourceUrl": "https://www.0404.go.kr/",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "countsBy": {
   "countries": 147,
   "rows": 213,
@@ -570,12 +570,12 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 2,
+     "lvl": 3,
      "region": "일부",
      "date": ""
     },
     {
-     "lvl": 3,
+     "lvl": 2,
      "region": "일부",
      "date": ""
     }
@@ -1344,17 +1344,17 @@
    "updated": "",
    "regions": [
     {
+     "lvl": 4,
+     "region": "일부",
+     "date": ""
+    },
+    {
      "lvl": 3,
      "region": "일부",
      "date": ""
     },
     {
      "lvl": 1,
-     "region": "일부",
-     "date": ""
-    },
-    {
-     "lvl": 4,
      "region": "일부",
      "date": ""
     }
@@ -1996,17 +1996,17 @@
    "updated": "",
    "regions": [
     {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    },
+    {
      "lvl": 3,
      "region": "일부",
      "date": ""
     },
     {
      "lvl": 2,
-     "region": "일부",
-     "date": ""
-    },
-    {
-     "lvl": 1,
      "region": "일부",
      "date": ""
     }
@@ -2838,5 +2838,5 @@
    "date": "2010-02-03"
   }
  ],
- "fetchedAt": "2026-12-25T01:21:36.204Z"
+ "fetchedAt": "2026-12-26T01:12:22.154Z"
 }
