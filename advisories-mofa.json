@@ -1,12 +1,12 @@
 {
  "source": "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
  "sourceUrl": "https://www.0404.go.kr/",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "countsBy": {
-  "countries": 147,
-  "rows": 213,
+  "countries": 148,
+  "rows": 214,
   "adjustments": 0,
-  "special": 13,
+  "special": 12,
   "bans": 20,
   "tips": 0
  },
@@ -615,12 +615,12 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 2,
+     "lvl": 3,
      "region": "일부",
      "date": ""
     },
     {
-     "lvl": 3,
+     "lvl": 2,
      "region": "일부",
      "date": ""
     }
@@ -1024,17 +1024,17 @@
    "updated": "",
    "regions": [
     {
+     "lvl": 1,
+     "region": "일부",
+     "date": ""
+    },
+    {
      "lvl": 3,
      "region": "일부",
      "date": ""
     },
     {
      "lvl": 2,
-     "region": "일부",
-     "date": ""
-    },
-    {
-     "lvl": 1,
      "region": "일부",
      "date": ""
     }
@@ -2158,6 +2158,21 @@
    ],
    "noteKo": "여행금지(2010-02-03 지정): 북키부주, 남키부주 · 출국권고: 3,4단계 지정 지역을 제외한 지역"
   },
+  "CU": {
+   "kr": "쿠바",
+   "en": "Cuba",
+   "base": 3,
+   "max": 3,
+   "special": false,
+   "updated": "",
+   "regions": [
+    {
+     "lvl": 3,
+     "region": "전체",
+     "date": ""
+    }
+   ]
+  },
   "KW": {
    "kr": "쿠웨이트",
    "en": "Kuwait",
@@ -2393,17 +2408,17 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 2,
-     "region": "일부",
-     "date": ""
-    },
-    {
      "lvl": 4,
      "region": "일부",
      "date": ""
     },
     {
      "lvl": 3,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 2,
      "region": "일부",
      "date": ""
     }
@@ -2438,12 +2453,12 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 4,
+     "lvl": 3,
      "region": "일부",
      "date": ""
     },
     {
-     "lvl": 3,
+     "lvl": 4,
      "region": "일부",
      "date": ""
     }
@@ -2662,13 +2677,6 @@
    "date": ""
   },
   {
-   "iso": "CU",
-   "country": "쿠바",
-   "evac": "전 지역",
-   "forb": "",
-   "date": ""
-  },
-  {
    "iso": "TH",
    "country": "태국",
    "evac": "치앙센, 매싸이 국경검문소",
@@ -2838,5 +2846,5 @@
    "date": "2010-02-03"
   }
  ],
- "fetchedAt": "2026-12-28T01:07:11.118Z"
+ "fetchedAt": "2026-12-29T03:43:04.000Z"
 }
