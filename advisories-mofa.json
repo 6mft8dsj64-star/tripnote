@@ -1,7 +1,7 @@
 {
  "source": "대한민국 외교부(공공데이터포털) 국가·지역별 여행경보",
  "sourceUrl": "https://www.0404.go.kr/",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "countsBy": {
   "countries": 148,
   "rows": 214,
@@ -1024,17 +1024,17 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 1,
-     "region": "일부",
-     "date": ""
-    },
-    {
      "lvl": 3,
      "region": "일부",
      "date": ""
     },
     {
      "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 1,
      "region": "일부",
      "date": ""
     }
@@ -1497,12 +1497,12 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 3,
+     "lvl": 2,
      "region": "일부",
      "date": ""
     },
     {
-     "lvl": 2,
+     "lvl": 3,
      "region": "일부",
      "date": ""
     }
@@ -1790,12 +1790,12 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 3,
+     "lvl": 2,
      "region": "일부",
      "date": ""
     },
     {
-     "lvl": 2,
+     "lvl": 3,
      "region": "일부",
      "date": ""
     }
@@ -1961,13 +1961,13 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 3,
-     "region": "일부",
+     "lvl": 2,
+     "region": "전체",
      "date": ""
     },
     {
-     "lvl": 2,
-     "region": "전체",
+     "lvl": 3,
+     "region": "일부",
      "date": ""
     }
    ]
@@ -2308,17 +2308,17 @@
    "updated": "",
    "regions": [
     {
-     "lvl": 3,
-     "region": "일부",
-     "date": ""
-    },
-    {
      "lvl": 2,
      "region": "일부",
      "date": ""
     },
     {
      "lvl": 1,
+     "region": "일부",
+     "date": ""
+    },
+    {
+     "lvl": 3,
      "region": "일부",
      "date": ""
     }
@@ -2408,17 +2408,17 @@
    "updated": "",
    "regions": [
     {
+     "lvl": 2,
+     "region": "일부",
+     "date": ""
+    },
+    {
      "lvl": 4,
      "region": "일부",
      "date": ""
     },
     {
      "lvl": 3,
-     "region": "일부",
-     "date": ""
-    },
-    {
-     "lvl": 2,
      "region": "일부",
      "date": ""
     }
@@ -2846,5 +2846,5 @@
    "date": "2010-02-03"
   }
  ],
- "fetchedAt": "2026-12-29T03:43:04.000Z"
+ "fetchedAt": "2026-12-30T01:53:14.376Z"
 }
